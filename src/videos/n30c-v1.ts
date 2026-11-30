@@ -27,17 +27,6 @@ export const plan: PlanNoticia = {
       cifras: [{ numero: "+50 mil", texto: "Personas" }],
     },
     { tipo: "cifras", desdeMs: 36850, hastaMs: 41450, antetitulo: "Balance del 2026", cifras: [{ numero: "100%", texto: "Positivo" }] },
-    {
-      tipo: "lista",
-      desdeMs: 41500,
-      hastaMs: 52650,
-      titulo: "Su 2026",
-      items: [
-        { texto: "Lanzamientos en la televisión", ms: 42647 },
-        { texto: "Giras nacionales", ms: 46593 },
-        { texto: "Gran proyección", ms: 49642 },
-      ],
-    },
   ],
   palabrasClave: ["\"Mi", "tendencia", "Elder", "Dayán", "Omar", "Geles", "900", "50", "100%", "positivo:"],
 };
