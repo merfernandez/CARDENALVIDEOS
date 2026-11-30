@@ -5,8 +5,8 @@ export const plan: PlanNoticia = {
   video: "n30c/v-cut.mp4",
   subtitulos: "n30c/v-cut-captions.json",
   seccion: "Noticias vallenatas",
-  // Elder cantando (selfie cuadrada, sin audio) a pantalla completa con fondo difuminado
-  apoyos: [{ desdeMs: 30700, hastaMs: 36800, src: "ap30/elder.mp4", desdeSeg: 20, proporcion: 1, etiqueta: "Elder Dayán Díaz" }],
+  // Video de apoyo (selfie cuadrada, sin audio, sin etiqueta) a pantalla completa con fondo difuminado
+  apoyos: [{ desdeMs: 30700, hastaMs: 36800, src: "ap30/elder.mp4", desdeSeg: 20, proporcion: 1 }],
   tarjetas: [
     {
       tipo: "cancion",
