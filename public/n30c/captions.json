@@ -1,0 +1,898 @@
+[
+ {
+  "text": " Tengo",
+  "startMs": 1080,
+  "endMs": 1560,
+  "timestampMs": 1080,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " dato",
+  "startMs": 1560,
+  "endMs": 1944,
+  "timestampMs": 1560,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " importante",
+  "startMs": 1944,
+  "endMs": 2903,
+  "timestampMs": 1944,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 2903,
+  "endMs": 3191,
+  "timestampMs": 2903,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cantor.",
+  "startMs": 3191,
+  "endMs": 3862,
+  "timestampMs": 3191,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Les",
+  "startMs": 3862,
+  "endMs": 4150,
+  "timestampMs": 3862,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cuento",
+  "startMs": 4150,
+  "endMs": 4725,
+  "timestampMs": 4150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 4725,
+  "endMs": 5013,
+  "timestampMs": 4725,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Mi",
+  "startMs": 5013,
+  "endMs": 5205,
+  "timestampMs": 5013,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Tóxica",
+  "startMs": 5205,
+  "endMs": 5781,
+  "timestampMs": 5205,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Bella",
+  "startMs": 5781,
+  "endMs": 6260,
+  "timestampMs": 5781,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " es",
+  "startMs": 6260,
+  "endMs": 6452,
+  "timestampMs": 6260,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 6452,
+  "endMs": 6644,
+  "timestampMs": 6452,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nueva",
+  "startMs": 6644,
+  "endMs": 7124,
+  "timestampMs": 6644,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " tendencia",
+  "startMs": 7124,
+  "endMs": 7987,
+  "timestampMs": 7124,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 7987,
+  "endMs": 8179,
+  "timestampMs": 7987,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " los",
+  "startMs": 8179,
+  "endMs": 8467,
+  "timestampMs": 8179,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " show",
+  "startMs": 8467,
+  "endMs": 8850,
+  "timestampMs": 8467,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " musical",
+  "startMs": 8850,
+  "endMs": 9522,
+  "timestampMs": 8850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 9522,
+  "endMs": 9714,
+  "timestampMs": 9522,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Hélder",
+  "startMs": 9714,
+  "endMs": 10289,
+  "timestampMs": 9714,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Dayan",
+  "startMs": 10289,
+  "endMs": 10769,
+  "timestampMs": 10289,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Díaz",
+  "startMs": 10769,
+  "endMs": 11152,
+  "timestampMs": 10769,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 11152,
+  "endMs": 11440,
+  "timestampMs": 11152,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " La",
+  "startMs": 11440,
+  "endMs": 11632,
+  "timestampMs": 11440,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Máquina.",
+  "startMs": 11632,
+  "endMs": 12400,
+  "timestampMs": 11632,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Esta",
+  "startMs": 12400,
+  "endMs": 13140,
+  "timestampMs": 12400,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canción",
+  "startMs": 13140,
+  "endMs": 13878,
+  "timestampMs": 13140,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " es",
+  "startMs": 13878,
+  "endMs": 14089,
+  "timestampMs": 13878,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 14089,
+  "endMs": 14300,
+  "timestampMs": 14089,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 14300,
+  "endMs": 14511,
+  "timestampMs": 14300,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " autoría",
+  "startMs": 14511,
+  "endMs": 15248,
+  "timestampMs": 14511,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 15248,
+  "endMs": 15565,
+  "timestampMs": 15248,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " inolvidable",
+  "startMs": 15565,
+  "endMs": 16724,
+  "timestampMs": 15565,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " compositor",
+  "startMs": 16724,
+  "endMs": 17778,
+  "timestampMs": 16724,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Omar",
+  "startMs": 17778,
+  "endMs": 18199,
+  "timestampMs": 17778,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Gélez",
+  "startMs": 18199,
+  "endMs": 18726,
+  "timestampMs": 18199,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Suárez.",
+  "startMs": 18726,
+  "endMs": 19464,
+  "timestampMs": 18726,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " En",
+  "startMs": 19464,
+  "endMs": 19675,
+  "timestampMs": 19464,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " TikTok",
+  "startMs": 19675,
+  "endMs": 20307,
+  "timestampMs": 19675,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " estuvimos",
+  "startMs": 20307,
+  "endMs": 21256,
+  "timestampMs": 20307,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " revisando",
+  "startMs": 21256,
+  "endMs": 22204,
+  "timestampMs": 21256,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 22204,
+  "endMs": 22310,
+  "timestampMs": 22204,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " ya",
+  "startMs": 22310,
+  "endMs": 22521,
+  "timestampMs": 22310,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " está",
+  "startMs": 22521,
+  "endMs": 22942,
+  "timestampMs": 22521,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " acercándose",
+  "startMs": 22942,
+  "endMs": 24101,
+  "timestampMs": 22942,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 24101,
+  "endMs": 24207,
+  "timestampMs": 24101,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " los",
+  "startMs": 24207,
+  "endMs": 24523,
+  "timestampMs": 24207,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 900",
+  "startMs": 24523,
+  "endMs": 24839,
+  "timestampMs": 24523,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mil",
+  "startMs": 24839,
+  "endMs": 25155,
+  "timestampMs": 24839,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " videos",
+  "startMs": 25155,
+  "endMs": 25788,
+  "timestampMs": 25155,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 25788,
+  "endMs": 25893,
+  "timestampMs": 25788,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " está",
+  "startMs": 25893,
+  "endMs": 26315,
+  "timestampMs": 25893,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 26315,
+  "endMs": 26526,
+  "timestampMs": 26315,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " tendencia.",
+  "startMs": 26526,
+  "endMs": 27580,
+  "timestampMs": 26526,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Además,",
+  "startMs": 27580,
+  "endMs": 28294,
+  "timestampMs": 27580,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Mi",
+  "startMs": 28294,
+  "endMs": 28499,
+  "timestampMs": 28294,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Tóxica",
+  "startMs": 28499,
+  "endMs": 29111,
+  "timestampMs": 28499,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Bella",
+  "startMs": 29111,
+  "endMs": 29622,
+  "timestampMs": 29111,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " fue",
+  "startMs": 29622,
+  "endMs": 29928,
+  "timestampMs": 29622,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " coreada",
+  "startMs": 29928,
+  "endMs": 30643,
+  "timestampMs": 29928,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " por",
+  "startMs": 30643,
+  "endMs": 30950,
+  "timestampMs": 30643,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " más",
+  "startMs": 30950,
+  "endMs": 31256,
+  "timestampMs": 30950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 31256,
+  "endMs": 31460,
+  "timestampMs": 31256,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 50",
+  "startMs": 31460,
+  "endMs": 31664,
+  "timestampMs": 31460,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mil",
+  "startMs": 31664,
+  "endMs": 31971,
+  "timestampMs": 31664,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " personas",
+  "startMs": 31971,
+  "endMs": 32788,
+  "timestampMs": 31971,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 32788,
+  "endMs": 32992,
+  "timestampMs": 32788,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " las",
+  "startMs": 32992,
+  "endMs": 33298,
+  "timestampMs": 32992,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " pasadas",
+  "startMs": 33298,
+  "endMs": 34013,
+  "timestampMs": 33298,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Feria",
+  "startMs": 34013,
+  "endMs": 34524,
+  "timestampMs": 34013,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 34524,
+  "endMs": 34728,
+  "timestampMs": 34524,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 34728,
+  "endMs": 34932,
+  "timestampMs": 34728,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Chinita",
+  "startMs": 34932,
+  "endMs": 35647,
+  "timestampMs": 34932,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 35647,
+  "endMs": 35852,
+  "timestampMs": 35647,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Maracaibo,",
+  "startMs": 35852,
+  "endMs": 36873,
+  "timestampMs": 35852,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Estado",
+  "startMs": 36873,
+  "endMs": 37486,
+  "timestampMs": 36873,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Zulia,",
+  "startMs": 37486,
+  "endMs": 38098,
+  "timestampMs": 37486,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Venezuela.",
+  "startMs": 38098,
+  "endMs": 39120,
+  "timestampMs": 38098,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Si",
+  "startMs": 39120,
+  "endMs": 39935,
+  "timestampMs": 39120,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " hacemos",
+  "startMs": 39935,
+  "endMs": 40726,
+  "timestampMs": 39935,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " un",
+  "startMs": 40726,
+  "endMs": 40952,
+  "timestampMs": 40726,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " balance",
+  "startMs": 40952,
+  "endMs": 41742,
+  "timestampMs": 40952,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 41742,
+  "endMs": 42081,
+  "timestampMs": 41742,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 2026",
+  "startMs": 42081,
+  "endMs": 42533,
+  "timestampMs": 42081,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 42533,
+  "endMs": 42871,
+  "timestampMs": 42533,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cantor,",
+  "startMs": 42871,
+  "endMs": 43662,
+  "timestampMs": 42871,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " sería",
+  "startMs": 43662,
+  "endMs": 44226,
+  "timestampMs": 43662,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 100%",
+  "startMs": 44226,
+  "endMs": 44678,
+  "timestampMs": 44226,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " positivo",
+  "startMs": 44678,
+  "endMs": 45581,
+  "timestampMs": 44678,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lanzamientos",
+  "startMs": 45581,
+  "endMs": 46936,
+  "timestampMs": 45581,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 46936,
+  "endMs": 47162,
+  "timestampMs": 46936,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 47162,
+  "endMs": 47388,
+  "timestampMs": 47162,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " televisión",
+  "startMs": 47388,
+  "endMs": 48517,
+  "timestampMs": 47388,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " colombiana,",
+  "startMs": 48517,
+  "endMs": 49759,
+  "timestampMs": 48517,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " giras",
+  "startMs": 49759,
+  "endMs": 50324,
+  "timestampMs": 49759,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nacionales",
+  "startMs": 50324,
+  "endMs": 51453,
+  "timestampMs": 50324,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 51453,
+  "endMs": 51566,
+  "timestampMs": 51453,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " por",
+  "startMs": 51566,
+  "endMs": 51905,
+  "timestampMs": 51566,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " supuesto",
+  "startMs": 51905,
+  "endMs": 52808,
+  "timestampMs": 51905,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " toda",
+  "startMs": 52808,
+  "endMs": 53260,
+  "timestampMs": 52808,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 53260,
+  "endMs": 53486,
+  "timestampMs": 53260,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " proyección",
+  "startMs": 53486,
+  "endMs": 54615,
+  "timestampMs": 53486,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 54615,
+  "endMs": 54954,
+  "timestampMs": 54615,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " ha",
+  "startMs": 54954,
+  "endMs": 55180,
+  "timestampMs": 54954,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " tenido",
+  "startMs": 55180,
+  "endMs": 55857,
+  "timestampMs": 55180,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Hélder",
+  "startMs": 55857,
+  "endMs": 56535,
+  "timestampMs": 55857,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Dayan",
+  "startMs": 56535,
+  "endMs": 57099,
+  "timestampMs": 56535,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Díaz",
+  "startMs": 57099,
+  "endMs": 57551,
+  "timestampMs": 57099,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 57551,
+  "endMs": 57777,
+  "timestampMs": 57551,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " este",
+  "startMs": 57777,
+  "endMs": 58515,
+  "timestampMs": 57777,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 2026.",
+  "startMs": 58515,
+  "endMs": 59080,
+  "timestampMs": 58515,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]
