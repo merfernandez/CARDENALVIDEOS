@@ -1,0 +1,578 @@
+[
+ {
+  "text": " Arrolladores",
+  "startMs": 363,
+  "endMs": 1532,
+  "timestampMs": 363,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 1532,
+  "endMs": 1727,
+  "timestampMs": 1532,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diciembre",
+  "startMs": 1727,
+  "endMs": 2605,
+  "timestampMs": 1727,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 2605,
+  "endMs": 2897,
+  "timestampMs": 2605,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " una",
+  "startMs": 2897,
+  "endMs": 3190,
+  "timestampMs": 2897,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " agenda",
+  "startMs": 3190,
+  "endMs": 3775,
+  "timestampMs": 3190,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " full,",
+  "startMs": 3775,
+  "endMs": 4262,
+  "timestampMs": 3775,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " así",
+  "startMs": 4262,
+  "endMs": 4555,
+  "timestampMs": 4262,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " están.",
+  "startMs": 4555,
+  "endMs": 5140,
+  "timestampMs": 4555,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Mario",
+  "startMs": 5140,
+  "endMs": 6287,
+  "timestampMs": 5140,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Serchar",
+  "startMs": 6287,
+  "endMs": 7095,
+  "timestampMs": 6287,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 7095,
+  "endMs": 7441,
+  "timestampMs": 7095,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Chucho",
+  "startMs": 7441,
+  "endMs": 8134,
+  "timestampMs": 7441,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Campo",
+  "startMs": 8134,
+  "endMs": 8711,
+  "timestampMs": 8134,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " estarán",
+  "startMs": 8711,
+  "endMs": 9946,
+  "timestampMs": 8711,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cumpliendo",
+  "startMs": 9946,
+  "endMs": 11100,
+  "timestampMs": 9946,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 32",
+  "startMs": 11100,
+  "endMs": 11331,
+  "timestampMs": 11100,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " conciertos",
+  "startMs": 11331,
+  "endMs": 12870,
+  "timestampMs": 11331,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 12870,
+  "endMs": 13217,
+  "timestampMs": 12870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 4",
+  "startMs": 13217,
+  "endMs": 13332,
+  "timestampMs": 13217,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " al",
+  "startMs": 13332,
+  "endMs": 13563,
+  "timestampMs": 13332,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 30",
+  "startMs": 13563,
+  "endMs": 13794,
+  "timestampMs": 13563,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 13794,
+  "endMs": 14025,
+  "timestampMs": 13794,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diciembre.",
+  "startMs": 14025,
+  "endMs": 15180,
+  "timestampMs": 14025,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Así",
+  "startMs": 15180,
+  "endMs": 16049,
+  "timestampMs": 15180,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lo",
+  "startMs": 16049,
+  "endMs": 16256,
+  "timestampMs": 16049,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " confirmó",
+  "startMs": 16256,
+  "endMs": 17083,
+  "timestampMs": 16256,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " su",
+  "startMs": 17083,
+  "endMs": 17290,
+  "timestampMs": 17083,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " manager,",
+  "startMs": 17290,
+  "endMs": 18422,
+  "timestampMs": 17290,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Luchito",
+  "startMs": 18422,
+  "endMs": 19147,
+  "timestampMs": 18422,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Quintero,",
+  "startMs": 19147,
+  "endMs": 20077,
+  "timestampMs": 19147,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " quien",
+  "startMs": 20077,
+  "endMs": 20595,
+  "timestampMs": 20077,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " hizo",
+  "startMs": 20595,
+  "endMs": 21380,
+  "timestampMs": 20595,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " también",
+  "startMs": 21380,
+  "endMs": 22104,
+  "timestampMs": 21380,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " un",
+  "startMs": 22104,
+  "endMs": 22311,
+  "timestampMs": 22104,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " balance",
+  "startMs": 22311,
+  "endMs": 23035,
+  "timestampMs": 22311,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 100%",
+  "startMs": 23035,
+  "endMs": 23449,
+  "timestampMs": 23035,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " positivo",
+  "startMs": 23449,
+  "endMs": 24722,
+  "timestampMs": 23449,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 24722,
+  "endMs": 24929,
+  "timestampMs": 24722,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " este",
+  "startMs": 24929,
+  "endMs": 25342,
+  "timestampMs": 24929,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 2026.",
+  "startMs": 25342,
+  "endMs": 25860,
+  "timestampMs": 25342,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Además,",
+  "startMs": 25860,
+  "endMs": 26779,
+  "timestampMs": 25860,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " el",
+  "startMs": 26779,
+  "endMs": 27417,
+  "timestampMs": 26779,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " impacto",
+  "startMs": 27417,
+  "endMs": 28059,
+  "timestampMs": 27417,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 28059,
+  "endMs": 28334,
+  "timestampMs": 28059,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " tuvieron",
+  "startMs": 28334,
+  "endMs": 29067,
+  "timestampMs": 28334,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 29067,
+  "endMs": 29342,
+  "timestampMs": 29067,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 29342,
+  "endMs": 29526,
+  "timestampMs": 29342,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " DVD",
+  "startMs": 29526,
+  "endMs": 29801,
+  "timestampMs": 29526,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " titulado",
+  "startMs": 29801,
+  "endMs": 30534,
+  "timestampMs": 29801,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Al",
+  "startMs": 30534,
+  "endMs": 30717,
+  "timestampMs": 30534,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Piso,",
+  "startMs": 30717,
+  "endMs": 31175,
+  "timestampMs": 30717,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " donde",
+  "startMs": 31175,
+  "endMs": 32044,
+  "timestampMs": 31175,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " se",
+  "startMs": 32044,
+  "endMs": 32227,
+  "timestampMs": 32044,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " desprenden",
+  "startMs": 32227,
+  "endMs": 33144,
+  "timestampMs": 32227,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diferentes",
+  "startMs": 33144,
+  "endMs": 34061,
+  "timestampMs": 33144,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canciones",
+  "startMs": 34061,
+  "endMs": 34885,
+  "timestampMs": 34061,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " exitosas",
+  "startMs": 34885,
+  "endMs": 35952,
+  "timestampMs": 34885,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 35952,
+  "endMs": 36135,
+  "timestampMs": 35952,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " un",
+  "startMs": 36135,
+  "endMs": 36318,
+  "timestampMs": 36135,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " formato",
+  "startMs": 36318,
+  "endMs": 36960,
+  "timestampMs": 36318,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 36960,
+  "endMs": 37504,
+  "timestampMs": 36960,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " vivo",
+  "startMs": 37504,
+  "endMs": 37871,
+  "timestampMs": 37504,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " al",
+  "startMs": 37871,
+  "endMs": 38054,
+  "timestampMs": 37871,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mejor",
+  "startMs": 38054,
+  "endMs": 38512,
+  "timestampMs": 38054,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " estilo",
+  "startMs": 38512,
+  "endMs": 39062,
+  "timestampMs": 38512,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 39062,
+  "endMs": 39245,
+  "timestampMs": 39062,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Mario",
+  "startMs": 39245,
+  "endMs": 39704,
+  "timestampMs": 39245,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Serchar",
+  "startMs": 39704,
+  "endMs": 40688,
+  "timestampMs": 39704,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 40688,
+  "endMs": 40780,
+  "timestampMs": 40688,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Chucho",
+  "startMs": 40780,
+  "endMs": 41330,
+  "timestampMs": 40780,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Campo.",
+  "startMs": 41330,
+  "endMs": 41880,
+  "timestampMs": 41330,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]

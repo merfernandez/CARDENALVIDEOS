@@ -1,0 +1,794 @@
+[
+ {
+  "text": " Cardenalistas,",
+  "startMs": 512,
+  "endMs": 1914,
+  "timestampMs": 512,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " llegó",
+  "startMs": 1914,
+  "endMs": 2415,
+  "timestampMs": 1914,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diciembre,",
+  "startMs": 2415,
+  "endMs": 3416,
+  "timestampMs": 2415,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " el",
+  "startMs": 3416,
+  "endMs": 3616,
+  "timestampMs": 3416,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mes",
+  "startMs": 3616,
+  "endMs": 3917,
+  "timestampMs": 3616,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " más",
+  "startMs": 3917,
+  "endMs": 4217,
+  "timestampMs": 3917,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " esperado",
+  "startMs": 4217,
+  "endMs": 5018,
+  "timestampMs": 4217,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 5018,
+  "endMs": 5319,
+  "timestampMs": 5018,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " año,",
+  "startMs": 5319,
+  "endMs": 5719,
+  "timestampMs": 5319,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Belita",
+  "startMs": 5719,
+  "endMs": 6320,
+  "timestampMs": 5719,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Saguinaldo,",
+  "startMs": 6320,
+  "endMs": 7421,
+  "timestampMs": 6320,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " cenas",
+  "startMs": 7421,
+  "endMs": 7922,
+  "timestampMs": 7421,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " navideñas,",
+  "startMs": 7922,
+  "endMs": 8923,
+  "timestampMs": 7922,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " despedimos",
+  "startMs": 8923,
+  "endMs": 9925,
+  "timestampMs": 8923,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 9925,
+  "endMs": 10125,
+  "timestampMs": 9925,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " año,",
+  "startMs": 10125,
+  "endMs": 10526,
+  "timestampMs": 10125,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " le",
+  "startMs": 10526,
+  "endMs": 11074,
+  "timestampMs": 10526,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " damos",
+  "startMs": 11074,
+  "endMs": 11575,
+  "timestampMs": 11074,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 11575,
+  "endMs": 11775,
+  "timestampMs": 11575,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " bienvenida",
+  "startMs": 11775,
+  "endMs": 12777,
+  "timestampMs": 11775,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " al",
+  "startMs": 12777,
+  "endMs": 12977,
+  "timestampMs": 12777,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nuevo",
+  "startMs": 12977,
+  "endMs": 13478,
+  "timestampMs": 12977,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " año",
+  "startMs": 13478,
+  "endMs": 14108,
+  "timestampMs": 13478,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 14108,
+  "endMs": 14408,
+  "timestampMs": 14108,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " una",
+  "startMs": 14408,
+  "endMs": 14709,
+  "timestampMs": 14408,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " familia",
+  "startMs": 14709,
+  "endMs": 15410,
+  "timestampMs": 14709,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " integrada",
+  "startMs": 15410,
+  "endMs": 16311,
+  "timestampMs": 15410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 16311,
+  "endMs": 16411,
+  "timestampMs": 16311,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " por",
+  "startMs": 16411,
+  "endMs": 16711,
+  "timestampMs": 16411,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " supuesto",
+  "startMs": 16711,
+  "endMs": 17513,
+  "timestampMs": 16711,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 17513,
+  "endMs": 18167,
+  "timestampMs": 17513,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Cardenal",
+  "startMs": 18167,
+  "endMs": 18968,
+  "timestampMs": 18167,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Estéreo.",
+  "startMs": 18968,
+  "endMs": 19769,
+  "timestampMs": 18968,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Hoy",
+  "startMs": 20240,
+  "endMs": 20510,
+  "timestampMs": 20240,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " les",
+  "startMs": 20510,
+  "endMs": 21146,
+  "timestampMs": 20510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " traigo",
+  "startMs": 21146,
+  "endMs": 21687,
+  "timestampMs": 21146,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " tres",
+  "startMs": 21687,
+  "endMs": 22047,
+  "timestampMs": 21687,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canciones",
+  "startMs": 22047,
+  "endMs": 22859,
+  "timestampMs": 22047,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " para",
+  "startMs": 22859,
+  "endMs": 23219,
+  "timestampMs": 22859,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " arrancar",
+  "startMs": 23219,
+  "endMs": 23941,
+  "timestampMs": 23219,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " esta",
+  "startMs": 23941,
+  "endMs": 24301,
+  "timestampMs": 23941,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " temporada",
+  "startMs": 24301,
+  "endMs": 25112,
+  "timestampMs": 24301,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " navideña.",
+  "startMs": 25112,
+  "endMs": 25924,
+  "timestampMs": 25112,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " En",
+  "startMs": 25924,
+  "endMs": 26104,
+  "timestampMs": 25924,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 26104,
+  "endMs": 26284,
+  "timestampMs": 26104,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " número",
+  "startMs": 26284,
+  "endMs": 26825,
+  "timestampMs": 26284,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " uno,",
+  "startMs": 26825,
+  "endMs": 27558,
+  "timestampMs": 26825,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Diomedes",
+  "startMs": 27558,
+  "endMs": 28279,
+  "timestampMs": 27558,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Díaz,",
+  "startMs": 28279,
+  "endMs": 28730,
+  "timestampMs": 28279,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " el",
+  "startMs": 28730,
+  "endMs": 28910,
+  "timestampMs": 28730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " más",
+  "startMs": 28910,
+  "endMs": 29180,
+  "timestampMs": 28910,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " grande",
+  "startMs": 29180,
+  "endMs": 29721,
+  "timestampMs": 29180,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 29721,
+  "endMs": 29901,
+  "timestampMs": 29721,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 29901,
+  "endMs": 30082,
+  "timestampMs": 29901,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " música",
+  "startMs": 30082,
+  "endMs": 30623,
+  "timestampMs": 30082,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " vallenata,",
+  "startMs": 30623,
+  "endMs": 31897,
+  "timestampMs": 30623,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " con",
+  "startMs": 31897,
+  "endMs": 32167,
+  "timestampMs": 31897,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mensaje",
+  "startMs": 32167,
+  "endMs": 32798,
+  "timestampMs": 32167,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 32798,
+  "endMs": 32978,
+  "timestampMs": 32798,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Navidad.",
+  "startMs": 32978,
+  "endMs": 33700,
+  "timestampMs": 32978,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " En",
+  "startMs": 33700,
+  "endMs": 34552,
+  "timestampMs": 33700,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 34552,
+  "endMs": 34736,
+  "timestampMs": 34552,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " dos,",
+  "startMs": 34736,
+  "endMs": 35105,
+  "timestampMs": 34736,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " el",
+  "startMs": 35105,
+  "endMs": 35289,
+  "timestampMs": 35105,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " auténtico",
+  "startMs": 35289,
+  "endMs": 36119,
+  "timestampMs": 35289,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " binomio",
+  "startMs": 36119,
+  "endMs": 36764,
+  "timestampMs": 36119,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 36764,
+  "endMs": 36949,
+  "timestampMs": 36764,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " oro,",
+  "startMs": 36949,
+  "endMs": 37318,
+  "timestampMs": 36949,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Rafael",
+  "startMs": 37318,
+  "endMs": 37871,
+  "timestampMs": 37318,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " e",
+  "startMs": 37871,
+  "endMs": 37963,
+  "timestampMs": 37871,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Israel,",
+  "startMs": 37963,
+  "endMs": 38608,
+  "timestampMs": 37963,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Navidad.",
+  "startMs": 38608,
+  "endMs": 39346,
+  "timestampMs": 38608,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Y",
+  "startMs": 39346,
+  "endMs": 39438,
+  "timestampMs": 39346,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 39438,
+  "endMs": 40214,
+  "timestampMs": 39438,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " tres,",
+  "startMs": 40214,
+  "endMs": 40675,
+  "timestampMs": 40214,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " es",
+  "startMs": 40675,
+  "endMs": 41438,
+  "timestampMs": 40675,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 41438,
+  "endMs": 41714,
+  "timestampMs": 41438,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Beto",
+  "startMs": 41714,
+  "endMs": 42083,
+  "timestampMs": 41714,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Zabaleta",
+  "startMs": 42083,
+  "endMs": 43223,
+  "timestampMs": 42083,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 43223,
+  "endMs": 43408,
+  "timestampMs": 43223,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Rafael",
+  "startMs": 43408,
+  "endMs": 43961,
+  "timestampMs": 43408,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Manjarrés,",
+  "startMs": 43961,
+  "endMs": 44883,
+  "timestampMs": 43961,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Bendito",
+  "startMs": 44883,
+  "endMs": 45528,
+  "timestampMs": 44883,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Diciembre,",
+  "startMs": 45528,
+  "endMs": 46875,
+  "timestampMs": 45528,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " tres",
+  "startMs": 46875,
+  "endMs": 47244,
+  "timestampMs": 46875,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canciones",
+  "startMs": 47244,
+  "endMs": 48074,
+  "timestampMs": 47244,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " para",
+  "startMs": 48074,
+  "endMs": 48443,
+  "timestampMs": 48074,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " ambientar",
+  "startMs": 48443,
+  "endMs": 49273,
+  "timestampMs": 48443,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " esta",
+  "startMs": 49273,
+  "endMs": 49990,
+  "timestampMs": 49273,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " temporada",
+  "startMs": 49990,
+  "endMs": 51122,
+  "timestampMs": 49990,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " navideña",
+  "startMs": 51122,
+  "endMs": 51859,
+  "timestampMs": 51122,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 51859,
+  "endMs": 51952,
+  "timestampMs": 51859,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " darle",
+  "startMs": 51952,
+  "endMs": 52413,
+  "timestampMs": 51952,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 52413,
+  "endMs": 52597,
+  "timestampMs": 52413,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " bienvenida",
+  "startMs": 52597,
+  "endMs": 53519,
+  "timestampMs": 52597,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " al",
+  "startMs": 53519,
+  "endMs": 53703,
+  "timestampMs": 53519,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mes",
+  "startMs": 53703,
+  "endMs": 53980,
+  "timestampMs": 53703,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 53980,
+  "endMs": 54537,
+  "timestampMs": 53980,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diciembre.",
+  "startMs": 54537,
+  "endMs": 55460,
+  "timestampMs": 54537,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]
