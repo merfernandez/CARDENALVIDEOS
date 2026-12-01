@@ -1,6 +1,6 @@
 import type { PlanNoticia } from "../NoticiaHoy";
 
-// 1 dic – Mario Cerchar y Chucho Campo: 32 conciertos en diciembre y el DVD "Al piso"
+// 1 dic – Mario Cerchar y Chucho Ocampo: 32 conciertos en diciembre y el DVD "Al piso"
 export const plan: PlanNoticia = {
   video: "d01a/v-cut.mp4",
   subtitulos: "d01a/v-cut-captions.json",
@@ -20,12 +20,12 @@ export const plan: PlanNoticia = {
       hastaMs: 8800,
       artistas: [
         { nombre: "Mario Cerchar", ms: 4837 },
-        { nombre: "Chucho Campo", ms: 6634 },
+        { nombre: "Chucho Ocampo", ms: 6634 },
       ],
     },
     { tipo: "cifras", desdeMs: 8850, hastaMs: 13600, antetitulo: "Del 4 al 30 de diciembre", cifras: [{ numero: "32", texto: "Conciertos" }] },
     { tipo: "sobria", desdeMs: 13650, hastaMs: 23050, antetitulo: "Lo confirmó su mánager", titulo: "Luchito Quintero" },
-    { tipo: "cancion", desdeMs: 23100, hastaMs: 27400, etiqueta: "DVD en vivo", titulo: "Al piso", detalle: "Mario Cerchar y Chucho Campo" },
+    { tipo: "cancion", desdeMs: 23100, hastaMs: 27400, etiqueta: "DVD en vivo", titulo: "Al piso", detalle: "Mario Cerchar y Chucho Ocampo" },
   ],
-  palabrasClave: ["Mario", "Cerchar", "Chucho", "Campo", "32", "conciertos", "Luchito", "Quintero,", "DVD", "\"Al"],
+  palabrasClave: ["Mario", "Cerchar", "Chucho", "Ocampo", "32", "conciertos", "Luchito", "Quintero,", "DVD", "\"Al"],
 };
