@@ -33,5 +33,5 @@ export const plan: PlanNoticia = {
     },
     { tipo: "sobria", desdeMs: 30650, hastaMs: 37800, antetitulo: "Se puede convertir en", titulo: "La canción vallenata del año" },
   ],
-  palabrasClave: ["Jorge", "Celedón,", "Celedón", "Jorjito", "Cali,", "Manizales", "Enero,", "nominado", "\"Me", "ti\"", "Rafa", "Manjarrés"],
+  palabrasClave: ["Jorge", "Celedón,", "Celedón", "Jorgito", "Cali,", "Manizales", "Enero,", "nominado", "\"Me", "ti\"", "Rafa", "Manjarrés"],
 };
