@@ -1,0 +1,506 @@
+[
+ {
+  "text": " El",
+  "startMs": 110,
+  "endMs": 290,
+  "timestampMs": 110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Puma",
+  "startMs": 290,
+  "endMs": 650,
+  "timestampMs": 290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 650,
+  "endMs": 770,
+  "timestampMs": 650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Vallenato",
+  "startMs": 770,
+  "endMs": 1570,
+  "timestampMs": 770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " presenta",
+  "startMs": 1570,
+  "endMs": 2190,
+  "timestampMs": 1570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " su",
+  "startMs": 2190,
+  "endMs": 2370,
+  "timestampMs": 2190,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " álbum",
+  "startMs": 2370,
+  "endMs": 3210,
+  "timestampMs": 2370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " musical",
+  "startMs": 3210,
+  "endMs": 3730,
+  "timestampMs": 3210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Volvían",
+  "startMs": 3730,
+  "endMs": 4410,
+  "timestampMs": 3730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 4410,
+  "endMs": 4650,
+  "timestampMs": 4410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Ser,",
+  "startMs": 4650,
+  "endMs": 4970,
+  "timestampMs": 4650,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " una",
+  "startMs": 4970,
+  "endMs": 5570,
+  "timestampMs": 4970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " producción",
+  "startMs": 5570,
+  "endMs": 5930,
+  "timestampMs": 5570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 5930,
+  "endMs": 6170,
+  "timestampMs": 5930,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " trae",
+  "startMs": 6170,
+  "endMs": 6730,
+  "timestampMs": 6170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 10",
+  "startMs": 6730,
+  "endMs": 7170,
+  "timestampMs": 6730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canciones",
+  "startMs": 7170,
+  "endMs": 8170,
+  "timestampMs": 7170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " donde",
+  "startMs": 8170,
+  "endMs": 8390,
+  "timestampMs": 8170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " se",
+  "startMs": 8390,
+  "endMs": 8670,
+  "timestampMs": 8390,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " destacan",
+  "startMs": 8670,
+  "endMs": 9130,
+  "timestampMs": 8670,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " compositores",
+  "startMs": 9130,
+  "endMs": 10110,
+  "timestampMs": 9130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " como",
+  "startMs": 10110,
+  "endMs": 10630,
+  "timestampMs": 10110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Iván",
+  "startMs": 10630,
+  "endMs": 11430,
+  "timestampMs": 10630,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Calderón,",
+  "startMs": 11430,
+  "endMs": 12350,
+  "timestampMs": 11430,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Alejandro",
+  "startMs": 12350,
+  "endMs": 12890,
+  "timestampMs": 12350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Sarmiento,",
+  "startMs": 12890,
+  "endMs": 13790,
+  "timestampMs": 12890,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Rolando",
+  "startMs": 13790,
+  "endMs": 14810,
+  "timestampMs": 13790,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Ochoa,",
+  "startMs": 14810,
+  "endMs": 15530,
+  "timestampMs": 14810,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Fabián",
+  "startMs": 15530,
+  "endMs": 16090,
+  "timestampMs": 15530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Corrales,",
+  "startMs": 16090,
+  "endMs": 17290,
+  "timestampMs": 16090,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " entre",
+  "startMs": 17350,
+  "endMs": 18050,
+  "timestampMs": 17350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " otros",
+  "startMs": 18050,
+  "endMs": 18550,
+  "timestampMs": 18050,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " compositores.",
+  "startMs": 18550,
+  "endMs": 19630,
+  "timestampMs": 18550,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Esta",
+  "startMs": 19630,
+  "endMs": 20130,
+  "timestampMs": 19630,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " producción",
+  "startMs": 20130,
+  "endMs": 20490,
+  "timestampMs": 20130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 20490,
+  "endMs": 20770,
+  "timestampMs": 20490,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Puma",
+  "startMs": 20770,
+  "endMs": 21110,
+  "timestampMs": 20770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 21110,
+  "endMs": 21250,
+  "timestampMs": 21110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Vallenato",
+  "startMs": 21250,
+  "endMs": 21890,
+  "timestampMs": 21250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 21890,
+  "endMs": 22030,
+  "timestampMs": 21890,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 22030,
+  "endMs": 22150,
+  "timestampMs": 22030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " acordeón",
+  "startMs": 22150,
+  "endMs": 22770,
+  "timestampMs": 22150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 22770,
+  "endMs": 23250,
+  "timestampMs": 22770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Harold",
+  "startMs": 23250,
+  "endMs": 23690,
+  "timestampMs": 23250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Ortega",
+  "startMs": 23690,
+  "endMs": 24230,
+  "timestampMs": 23690,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " se",
+  "startMs": 24230,
+  "endMs": 24590,
+  "timestampMs": 24230,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " encuentra",
+  "startMs": 24590,
+  "endMs": 24910,
+  "timestampMs": 24590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " disponible",
+  "startMs": 24910,
+  "endMs": 25390,
+  "timestampMs": 24910,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 25390,
+  "endMs": 25830,
+  "timestampMs": 25390,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " todas",
+  "startMs": 25830,
+  "endMs": 26070,
+  "timestampMs": 25830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " las",
+  "startMs": 26070,
+  "endMs": 26350,
+  "timestampMs": 26070,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " plataformas",
+  "startMs": 26350,
+  "endMs": 27110,
+  "timestampMs": 26350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " digitales.",
+  "startMs": 27110,
+  "endMs": 27710,
+  "timestampMs": 27110,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Volvían",
+  "startMs": 27710,
+  "endMs": 28030,
+  "timestampMs": 27710,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 28030,
+  "endMs": 28230,
+  "timestampMs": 28030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " ser,",
+  "startMs": 28230,
+  "endMs": 28570,
+  "timestampMs": 28230,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " es",
+  "startMs": 28570,
+  "endMs": 28730,
+  "timestampMs": 28570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lo",
+  "startMs": 28730,
+  "endMs": 29050,
+  "timestampMs": 28730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nuevo",
+  "startMs": 29050,
+  "endMs": 29450,
+  "timestampMs": 29050,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 29450,
+  "endMs": 29670,
+  "timestampMs": 29450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Puma",
+  "startMs": 29670,
+  "endMs": 30310,
+  "timestampMs": 29670,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 30310,
+  "endMs": 30570,
+  "timestampMs": 30310,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Vallenato.",
+  "startMs": 30570,
+  "endMs": 31220,
+  "timestampMs": 30570,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]

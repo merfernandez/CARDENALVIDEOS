@@ -1,0 +1,514 @@
+[
+ {
+  "text": " Vamos",
+  "startMs": 850,
+  "endMs": 1010,
+  "timestampMs": 850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 1010,
+  "endMs": 1210,
+  "timestampMs": 1010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " hablar",
+  "startMs": 1210,
+  "endMs": 1410,
+  "timestampMs": 1210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 1410,
+  "endMs": 1710,
+  "timestampMs": 1410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Eber",
+  "startMs": 1710,
+  "endMs": 2050,
+  "timestampMs": 1710,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Vargas,",
+  "startMs": 2050,
+  "endMs": 2530,
+  "timestampMs": 2050,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " que",
+  "startMs": 2530,
+  "endMs": 2770,
+  "timestampMs": 2530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " será",
+  "startMs": 2770,
+  "endMs": 2950,
+  "timestampMs": 2770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 2950,
+  "endMs": 3370,
+  "timestampMs": 2950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " primer",
+  "startMs": 3370,
+  "endMs": 3710,
+  "timestampMs": 3370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " artista",
+  "startMs": 3710,
+  "endMs": 4190,
+  "timestampMs": 3710,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 4190,
+  "endMs": 4390,
+  "timestampMs": 4190,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " género",
+  "startMs": 4390,
+  "endMs": 5070,
+  "timestampMs": 4390,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 5070,
+  "endMs": 5370,
+  "timestampMs": 5070,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cantar",
+  "startMs": 5370,
+  "endMs": 6190,
+  "timestampMs": 5370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 6190,
+  "endMs": 6350,
+  "timestampMs": 6190,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 6350,
+  "endMs": 6550,
+  "timestampMs": 6350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Davi",
+  "startMs": 6550,
+  "endMs": 7230,
+  "timestampMs": 6550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Arena",
+  "startMs": 7230,
+  "endMs": 7610,
+  "timestampMs": 7230,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 7610,
+  "endMs": 8010,
+  "timestampMs": 7610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Medellín.",
+  "startMs": 8010,
+  "endMs": 8710,
+  "timestampMs": 8010,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " La",
+  "startMs": 8710,
+  "endMs": 8870,
+  "timestampMs": 8710,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cita",
+  "startMs": 8870,
+  "endMs": 9590,
+  "timestampMs": 8870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " es",
+  "startMs": 9590,
+  "endMs": 9850,
+  "timestampMs": 9590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " este",
+  "startMs": 9850,
+  "endMs": 10370,
+  "timestampMs": 9850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 4",
+  "startMs": 10370,
+  "endMs": 10650,
+  "timestampMs": 10370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 10650,
+  "endMs": 10890,
+  "timestampMs": 10650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diciembre",
+  "startMs": 10890,
+  "endMs": 11470,
+  "timestampMs": 10890,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " donde",
+  "startMs": 11470,
+  "endMs": 11870,
+  "timestampMs": 11470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Eber",
+  "startMs": 11870,
+  "endMs": 12290,
+  "timestampMs": 11870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Vargas",
+  "startMs": 12290,
+  "endMs": 13290,
+  "timestampMs": 12290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " realizará",
+  "startMs": 13290,
+  "endMs": 13950,
+  "timestampMs": 13290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " un",
+  "startMs": 13950,
+  "endMs": 14150,
+  "timestampMs": 13950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " recorrido",
+  "startMs": 14150,
+  "endMs": 15070,
+  "timestampMs": 14150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " por",
+  "startMs": 15070,
+  "endMs": 15390,
+  "timestampMs": 15070,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " sus",
+  "startMs": 15390,
+  "endMs": 15790,
+  "timestampMs": 15390,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 30",
+  "startMs": 15790,
+  "endMs": 16230,
+  "timestampMs": 15790,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " años",
+  "startMs": 16230,
+  "endMs": 16530,
+  "timestampMs": 16230,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 16530,
+  "endMs": 17070,
+  "timestampMs": 16530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " trayectoria,",
+  "startMs": 17070,
+  "endMs": 18090,
+  "timestampMs": 17070,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " interpretando",
+  "startMs": 18090,
+  "endMs": 19150,
+  "timestampMs": 18090,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cada",
+  "startMs": 19150,
+  "endMs": 19470,
+  "timestampMs": 19150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " uno",
+  "startMs": 19470,
+  "endMs": 19610,
+  "timestampMs": 19470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 19610,
+  "endMs": 19850,
+  "timestampMs": 19610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " los",
+  "startMs": 19850,
+  "endMs": 20130,
+  "timestampMs": 19850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " éxitos.",
+  "startMs": 20130,
+  "endMs": 20890,
+  "timestampMs": 20130,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " La",
+  "startMs": 20890,
+  "endMs": 21050,
+  "timestampMs": 20890,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cita",
+  "startMs": 21050,
+  "endMs": 21770,
+  "timestampMs": 21050,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " es",
+  "startMs": 21770,
+  "endMs": 22010,
+  "timestampMs": 21770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " este",
+  "startMs": 22010,
+  "endMs": 22430,
+  "timestampMs": 22010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 4",
+  "startMs": 22430,
+  "endMs": 22690,
+  "timestampMs": 22430,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 22690,
+  "endMs": 22890,
+  "timestampMs": 22690,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diciembre",
+  "startMs": 22890,
+  "endMs": 23370,
+  "timestampMs": 22890,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 23370,
+  "endMs": 23490,
+  "timestampMs": 23370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 23470,
+  "endMs": 23750,
+  "timestampMs": 23470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Davi",
+  "startMs": 23750,
+  "endMs": 24190,
+  "timestampMs": 23750,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Arena",
+  "startMs": 24190,
+  "endMs": 24470,
+  "timestampMs": 24190,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 24470,
+  "endMs": 24650,
+  "timestampMs": 24470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " un",
+  "startMs": 24650,
+  "endMs": 24850,
+  "timestampMs": 24650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " artista",
+  "startMs": 24850,
+  "endMs": 25310,
+  "timestampMs": 24850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " romántico",
+  "startMs": 25310,
+  "endMs": 26510,
+  "timestampMs": 25310,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " especial,",
+  "startMs": 26810,
+  "endMs": 27550,
+  "timestampMs": 26810,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Eber",
+  "startMs": 27550,
+  "endMs": 27910,
+  "timestampMs": 27550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Vargas.",
+  "startMs": 27910,
+  "endMs": 28360,
+  "timestampMs": 27910,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]
