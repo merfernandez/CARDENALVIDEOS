@@ -1,3 +1,4 @@
+import { Bajar } from "./MasViralesVideo";
 import { Video } from "@remotion/media";
 import { AbsoluteFill, Sequence, staticFile, useVideoConfig } from "remotion";
 import { z } from "zod";
@@ -72,6 +73,8 @@ import { plan as d02bv1 } from "./videos/d02b-v1";
 import { plan as d03av1 } from "./videos/d03a-v1";
 import { plan as d03bv1 } from "./videos/d03b-v1";
 import { plan as d03cv1 } from "./videos/d03c-v1";
+import { plan as d07av1 } from "./videos/d07a-v1";
+import { plan as d07bv1 } from "./videos/d07b-v1";
 
 type Tramo = { desdeMs: number; hastaMs: number };
 export type TarjetaPlan = Tramo &
@@ -105,6 +108,8 @@ export type PlanNoticia = {
   palabrasClave: string[];
   // Noticias serias: subtítulos sin recuadro ni pop
   sobrio?: boolean;
+  // Cuando William está muy cerca de la cámara: tarjetas abajo, bajo los subtítulos
+  tarjetasAbajo?: boolean;
 };
 
 export const PLANES_HOY = {
@@ -162,6 +167,8 @@ export const PLANES_HOY = {
   d03av1,
   d03bv1,
   d03cv1,
+  d07av1,
+  d07bv1,
 };
 
 export const noticiaHoySchema = z.object({
@@ -177,6 +184,11 @@ export const noticiaHoySchema = z.object({
 
 const NOMBRE = "William de la Rosa";
 const CARGO = "Director artístico del Sistema Cardenal";
+
+const Posicion: React.FC<{ abajo?: boolean; children: React.ReactNode }> = ({
+  abajo,
+  children,
+}) => (abajo ? <Bajar>{children}</Bajar> : <>{children}</>);
 
 export const NoticiaHoy: React.FC<z.infer<typeof noticiaHoySchema>> = ({
   plan,
@@ -225,29 +237,31 @@ export const NoticiaHoy: React.FC<z.infer<typeof noticiaHoySchema>> = ({
       ))}
       {p.tarjetas.map((t) => (
         <Sequence key={t.desdeMs} {...tramo(t)} name={t.tipo}>
-          {t.tipo === "sobria" ? (
-            <TarjetaSobria antetitulo={t.antetitulo} titulo={t.titulo} />
-          ) : t.tipo === "cifras" ? (
-            <TarjetaCifras antetitulo={t.antetitulo} cifras={t.cifras} />
-          ) : t.tipo === "portada" ? (
-            <PortadaAlbum src={t.src} lado={t.lado} etiqueta={t.etiqueta} />
-          ) : t.tipo === "lista" ? (
-            <TarjetaLista
-              titulo={t.titulo}
-              desdeMs={t.desdeMs}
-              items={t.items}
-            />
-          ) : t.tipo === "redes" ? (
-            <TarjetaRedes texto={t.texto} redes={t.redes} />
-          ) : t.tipo === "artistas" ? (
-            <TarjetaArtistas desdeMs={t.desdeMs} artistas={t.artistas} />
-          ) : (
-            <TarjetaCancion
-              etiqueta={t.etiqueta}
-              titulo={t.titulo}
-              detalle={t.detalle}
-            />
-          )}
+          <Posicion abajo={p.tarjetasAbajo}>
+            {t.tipo === "sobria" ? (
+              <TarjetaSobria antetitulo={t.antetitulo} titulo={t.titulo} />
+            ) : t.tipo === "cifras" ? (
+              <TarjetaCifras antetitulo={t.antetitulo} cifras={t.cifras} />
+            ) : t.tipo === "portada" ? (
+              <PortadaAlbum src={t.src} lado={t.lado} etiqueta={t.etiqueta} />
+            ) : t.tipo === "lista" ? (
+              <TarjetaLista
+                titulo={t.titulo}
+                desdeMs={t.desdeMs}
+                items={t.items}
+              />
+            ) : t.tipo === "redes" ? (
+              <TarjetaRedes texto={t.texto} redes={t.redes} />
+            ) : t.tipo === "artistas" ? (
+              <TarjetaArtistas desdeMs={t.desdeMs} artistas={t.artistas} />
+            ) : (
+              <TarjetaCancion
+                etiqueta={t.etiqueta}
+                titulo={t.titulo}
+                detalle={t.detalle}
+              />
+            )}
+          </Posicion>
         </Sequence>
       ))}
       <Subtitulos
