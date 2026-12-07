@@ -1,0 +1,586 @@
+[
+ {
+  "text": " Les",
+  "startMs": 1550,
+  "endMs": 1710,
+  "timestampMs": 1550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cuento",
+  "startMs": 1710,
+  "endMs": 1970,
+  "timestampMs": 1710,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 1970,
+  "endMs": 2130,
+  "timestampMs": 1970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Luífer",
+  "startMs": 2130,
+  "endMs": 2490,
+  "timestampMs": 2130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Cuello",
+  "startMs": 2490,
+  "endMs": 2810,
+  "timestampMs": 2490,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 2810,
+  "endMs": 2930,
+  "timestampMs": 2810,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Mane",
+  "startMs": 2910,
+  "endMs": 3310,
+  "timestampMs": 2910,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Julián",
+  "startMs": 3310,
+  "endMs": 3750,
+  "timestampMs": 3310,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " se",
+  "startMs": 3750,
+  "endMs": 4090,
+  "timestampMs": 3750,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " vienen",
+  "startMs": 4090,
+  "endMs": 4530,
+  "timestampMs": 4090,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 4530,
+  "endMs": 4810,
+  "timestampMs": 4530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " La",
+  "startMs": 4810,
+  "endMs": 5090,
+  "timestampMs": 4810,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Chocha",
+  "startMs": 5090,
+  "endMs": 5830,
+  "timestampMs": 5090,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " un",
+  "startMs": 5830,
+  "endMs": 6410,
+  "timestampMs": 5830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " tema",
+  "startMs": 6410,
+  "endMs": 6670,
+  "timestampMs": 6410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 6670,
+  "endMs": 7050,
+  "timestampMs": 6670,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " fin",
+  "startMs": 7050,
+  "endMs": 7250,
+  "timestampMs": 7050,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 7250,
+  "endMs": 7550,
+  "timestampMs": 7250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " año",
+  "startMs": 7550,
+  "endMs": 7710,
+  "timestampMs": 7550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 7710,
+  "endMs": 7850,
+  "timestampMs": 7710,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 7850,
+  "endMs": 8450,
+  "timestampMs": 7850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " carnaval",
+  "startMs": 8450,
+  "endMs": 9290,
+  "timestampMs": 8450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " al",
+  "startMs": 9290,
+  "endMs": 9510,
+  "timestampMs": 9290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mejor",
+  "startMs": 9510,
+  "endMs": 9890,
+  "timestampMs": 9510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " estilo",
+  "startMs": 9890,
+  "endMs": 10470,
+  "timestampMs": 9890,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 10470,
+  "endMs": 10670,
+  "timestampMs": 10470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Luífer",
+  "startMs": 10670,
+  "endMs": 11070,
+  "timestampMs": 10670,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Cuello",
+  "startMs": 11070,
+  "endMs": 11630,
+  "timestampMs": 11070,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 11630,
+  "endMs": 11850,
+  "timestampMs": 11630,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Mane",
+  "startMs": 11850,
+  "endMs": 12310,
+  "timestampMs": 11850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Julián",
+  "startMs": 12310,
+  "endMs": 13130,
+  "timestampMs": 12310,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Luífer",
+  "startMs": 13130,
+  "endMs": 13570,
+  "timestampMs": 13130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " ha",
+  "startMs": 13570,
+  "endMs": 13850,
+  "timestampMs": 13570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " dado",
+  "startMs": 13850,
+  "endMs": 14530,
+  "timestampMs": 13850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " picaditos",
+  "startMs": 14530,
+  "endMs": 15170,
+  "timestampMs": 14530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " por",
+  "startMs": 15170,
+  "endMs": 15330,
+  "timestampMs": 15170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " ahí",
+  "startMs": 15330,
+  "endMs": 15470,
+  "timestampMs": 15330,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 15470,
+  "endMs": 15730,
+  "timestampMs": 15470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " redes",
+  "startMs": 15730,
+  "endMs": 16270,
+  "timestampMs": 15730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " sociales",
+  "startMs": 16270,
+  "endMs": 16790,
+  "timestampMs": 16270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 16790,
+  "endMs": 16950,
+  "timestampMs": 16790,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 16950,
+  "endMs": 17130,
+  "timestampMs": 16950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " se",
+  "startMs": 17130,
+  "endMs": 17450,
+  "timestampMs": 17130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " trata",
+  "startMs": 17450,
+  "endMs": 17630,
+  "timestampMs": 17450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 17630,
+  "endMs": 17990,
+  "timestampMs": 17630,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canción",
+  "startMs": 17990,
+  "endMs": 18190,
+  "timestampMs": 17990,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 18190,
+  "endMs": 18390,
+  "timestampMs": 18190,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lo",
+  "startMs": 18390,
+  "endMs": 18750,
+  "timestampMs": 18390,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " picaresco",
+  "startMs": 18750,
+  "endMs": 19450,
+  "timestampMs": 18750,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lo",
+  "startMs": 19450,
+  "endMs": 19610,
+  "timestampMs": 19450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " picante",
+  "startMs": 19610,
+  "endMs": 20150,
+  "timestampMs": 19610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 20150,
+  "endMs": 20270,
+  "timestampMs": 20150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " es",
+  "startMs": 20230,
+  "endMs": 20410,
+  "timestampMs": 20230,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " esta",
+  "startMs": 20410,
+  "endMs": 20830,
+  "timestampMs": 20410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canción",
+  "startMs": 20830,
+  "endMs": 21450,
+  "timestampMs": 20830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " La",
+  "startMs": 21450,
+  "endMs": 21710,
+  "timestampMs": 21450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Chocha,",
+  "startMs": 21710,
+  "endMs": 22490,
+  "timestampMs": 21710,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " lo",
+  "startMs": 22490,
+  "endMs": 22950,
+  "timestampMs": 22490,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nuevo",
+  "startMs": 22950,
+  "endMs": 23170,
+  "timestampMs": 22950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 23170,
+  "endMs": 23350,
+  "timestampMs": 23170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Luífer",
+  "startMs": 23350,
+  "endMs": 23790,
+  "timestampMs": 23350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Cuello",
+  "startMs": 23790,
+  "endMs": 24210,
+  "timestampMs": 23790,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " disponible",
+  "startMs": 24210,
+  "endMs": 25250,
+  "timestampMs": 24210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " este",
+  "startMs": 25250,
+  "endMs": 25610,
+  "timestampMs": 25250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 10",
+  "startMs": 25610,
+  "endMs": 25750,
+  "timestampMs": 25610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 25750,
+  "endMs": 25970,
+  "timestampMs": 25750,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diciembre",
+  "startMs": 25970,
+  "endMs": 26530,
+  "timestampMs": 25970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 26530,
+  "endMs": 27010,
+  "timestampMs": 26530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " todas",
+  "startMs": 27010,
+  "endMs": 27210,
+  "timestampMs": 27010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " las",
+  "startMs": 27210,
+  "endMs": 27550,
+  "timestampMs": 27210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " plataformas",
+  "startMs": 27550,
+  "endMs": 28750,
+  "timestampMs": 27550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " digitales",
+  "startMs": 28870,
+  "endMs": 29590,
+  "timestampMs": 28870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Gracias.",
+  "startMs": 29590,
+  "endMs": 30740,
+  "timestampMs": 29590,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]

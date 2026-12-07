@@ -1,0 +1,586 @@
+[
+ {
+  "text": " Iván",
+  "startMs": 1250,
+  "endMs": 1570,
+  "timestampMs": 1250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Villazón,",
+  "startMs": 1570,
+  "endMs": 2010,
+  "timestampMs": 1570,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " el",
+  "startMs": 2010,
+  "endMs": 2270,
+  "timestampMs": 2010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cantor",
+  "startMs": 2270,
+  "endMs": 2530,
+  "timestampMs": 2270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 2530,
+  "endMs": 2750,
+  "timestampMs": 2530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cantores,",
+  "startMs": 2750,
+  "endMs": 3430,
+  "timestampMs": 2750,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " prende",
+  "startMs": 3430,
+  "endMs": 3770,
+  "timestampMs": 3430,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " las",
+  "startMs": 3770,
+  "endMs": 3970,
+  "timestampMs": 3770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " fiestas",
+  "startMs": 3970,
+  "endMs": 4570,
+  "timestampMs": 3970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 4570,
+  "endMs": 4890,
+  "timestampMs": 4570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Belita,",
+  "startMs": 4890,
+  "endMs": 5470,
+  "timestampMs": 4890,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Navidad",
+  "startMs": 5470,
+  "endMs": 5830,
+  "timestampMs": 5470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 5830,
+  "endMs": 6050,
+  "timestampMs": 5830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " fin",
+  "startMs": 6050,
+  "endMs": 6250,
+  "timestampMs": 6050,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 6250,
+  "endMs": 6570,
+  "timestampMs": 6250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " año",
+  "startMs": 6570,
+  "endMs": 7070,
+  "timestampMs": 6570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 7070,
+  "endMs": 7450,
+  "timestampMs": 7070,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 7450,
+  "endMs": 7830,
+  "timestampMs": 7450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lanzamiento",
+  "startMs": 7830,
+  "endMs": 8990,
+  "timestampMs": 7830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 8990,
+  "endMs": 9270,
+  "timestampMs": 8990,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " su",
+  "startMs": 9270,
+  "endMs": 9650,
+  "timestampMs": 9270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nuevo",
+  "startMs": 9650,
+  "endMs": 10210,
+  "timestampMs": 9650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " sencillo",
+  "startMs": 10210,
+  "endMs": 10990,
+  "timestampMs": 10210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " musical,",
+  "startMs": 10990,
+  "endMs": 11530,
+  "timestampMs": 10990,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Anticipo",
+  "startMs": 11530,
+  "endMs": 12150,
+  "timestampMs": 11530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 12150,
+  "endMs": 12270,
+  "timestampMs": 12150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lo",
+  "startMs": 12210,
+  "endMs": 12330,
+  "timestampMs": 12210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 12310,
+  "endMs": 12550,
+  "timestampMs": 12310,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " será",
+  "startMs": 12550,
+  "endMs": 13150,
+  "timestampMs": 12550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " su",
+  "startMs": 13150,
+  "endMs": 13650,
+  "timestampMs": 13150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " producción.",
+  "startMs": 13650,
+  "endMs": 14030,
+  "timestampMs": 13650,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Se",
+  "startMs": 14030,
+  "endMs": 14410,
+  "timestampMs": 14030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " trata",
+  "startMs": 14410,
+  "endMs": 14570,
+  "timestampMs": 14410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 14570,
+  "endMs": 14690,
+  "timestampMs": 14570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 14670,
+  "endMs": 15150,
+  "timestampMs": 14670,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canción",
+  "startMs": 15150,
+  "endMs": 15650,
+  "timestampMs": 15150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Por",
+  "startMs": 15650,
+  "endMs": 15890,
+  "timestampMs": 15650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Ti,",
+  "startMs": 15890,
+  "endMs": 16450,
+  "timestampMs": 15890,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " de",
+  "startMs": 16450,
+  "endMs": 16570,
+  "timestampMs": 16450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 16550,
+  "endMs": 16770,
+  "timestampMs": 16550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " autoría",
+  "startMs": 16770,
+  "endMs": 17110,
+  "timestampMs": 16770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 17110,
+  "endMs": 17290,
+  "timestampMs": 17110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Rolando",
+  "startMs": 17290,
+  "endMs": 17850,
+  "timestampMs": 17290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Ochoa,",
+  "startMs": 17850,
+  "endMs": 18570,
+  "timestampMs": 17850,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " invitado",
+  "startMs": 18570,
+  "endMs": 19090,
+  "timestampMs": 18570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " especial",
+  "startMs": 19090,
+  "endMs": 19330,
+  "timestampMs": 19090,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Rolando",
+  "startMs": 19330,
+  "endMs": 19730,
+  "timestampMs": 19330,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Ochoa",
+  "startMs": 19730,
+  "endMs": 20130,
+  "timestampMs": 19730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " también",
+  "startMs": 20130,
+  "endMs": 20730,
+  "timestampMs": 20130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 20730,
+  "endMs": 20910,
+  "timestampMs": 20730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 20910,
+  "endMs": 21070,
+  "timestampMs": 20910,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " acordeón.",
+  "startMs": 21070,
+  "endMs": 21950,
+  "timestampMs": 21070,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Por",
+  "startMs": 21950,
+  "endMs": 22170,
+  "timestampMs": 21950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Ti",
+  "startMs": 22170,
+  "endMs": 22570,
+  "timestampMs": 22170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " ha",
+  "startMs": 22570,
+  "endMs": 22790,
+  "timestampMs": 22570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " sido",
+  "startMs": 22790,
+  "endMs": 23090,
+  "timestampMs": 22790,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " todo",
+  "startMs": 23090,
+  "endMs": 23370,
+  "timestampMs": 23090,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " un",
+  "startMs": 23370,
+  "endMs": 23710,
+  "timestampMs": 23370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " suceso",
+  "startMs": 23710,
+  "endMs": 24210,
+  "timestampMs": 23710,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 24210,
+  "endMs": 24590,
+  "timestampMs": 24210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " plataformas",
+  "startMs": 24590,
+  "endMs": 25370,
+  "timestampMs": 24590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " digitales",
+  "startMs": 25370,
+  "endMs": 26170,
+  "timestampMs": 25370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 26170,
+  "endMs": 26430,
+  "timestampMs": 26170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " emisoras",
+  "startMs": 26430,
+  "endMs": 27270,
+  "timestampMs": 26430,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 27270,
+  "endMs": 27630,
+  "timestampMs": 27270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " país",
+  "startMs": 27630,
+  "endMs": 27910,
+  "timestampMs": 27630,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 27910,
+  "endMs": 28110,
+  "timestampMs": 27910,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Iván",
+  "startMs": 28110,
+  "endMs": 28390,
+  "timestampMs": 28110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Villazón,",
+  "startMs": 28390,
+  "endMs": 29390,
+  "timestampMs": 28390,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " el",
+  "startMs": 29390,
+  "endMs": 29790,
+  "timestampMs": 29390,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cantor",
+  "startMs": 29790,
+  "endMs": 30050,
+  "timestampMs": 29790,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 30050,
+  "endMs": 30310,
+  "timestampMs": 30050,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cantores.",
+  "startMs": 30310,
+  "endMs": 30760,
+  "timestampMs": 30310,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]
