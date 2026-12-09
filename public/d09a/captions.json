@@ -1,0 +1,610 @@
+[
+ {
+  "text": " Para",
+  "startMs": 230,
+  "endMs": 450,
+  "timestampMs": 230,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " esta",
+  "startMs": 450,
+  "endMs": 870,
+  "timestampMs": 450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " temporada",
+  "startMs": 870,
+  "endMs": 1030,
+  "timestampMs": 870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 1030,
+  "endMs": 1210,
+  "timestampMs": 1030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " fin",
+  "startMs": 1210,
+  "endMs": 1350,
+  "timestampMs": 1210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 1350,
+  "endMs": 1510,
+  "timestampMs": 1350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " año,",
+  "startMs": 1510,
+  "endMs": 1950,
+  "timestampMs": 1510,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " nuestros",
+  "startMs": 1950,
+  "endMs": 2250,
+  "timestampMs": 1950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " artistas",
+  "startMs": 2250,
+  "endMs": 2670,
+  "timestampMs": 2250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " vallenatos",
+  "startMs": 2670,
+  "endMs": 3490,
+  "timestampMs": 2670,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nos",
+  "startMs": 3490,
+  "endMs": 3730,
+  "timestampMs": 3490,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " han",
+  "startMs": 3730,
+  "endMs": 4110,
+  "timestampMs": 3730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " entregado",
+  "startMs": 4110,
+  "endMs": 4850,
+  "timestampMs": 4110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " fusiones",
+  "startMs": 4850,
+  "endMs": 5470,
+  "timestampMs": 4850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 5470,
+  "endMs": 5710,
+  "timestampMs": 5470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 5710,
+  "endMs": 5970,
+  "timestampMs": 5710,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " merengue",
+  "startMs": 5970,
+  "endMs": 6890,
+  "timestampMs": 5970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " dominicano.",
+  "startMs": 6890,
+  "endMs": 8090,
+  "timestampMs": 6890,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " El",
+  "startMs": 8370,
+  "endMs": 8770,
+  "timestampMs": 8370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " primero",
+  "startMs": 8770,
+  "endMs": 8930,
+  "timestampMs": 8770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 8930,
+  "endMs": 9370,
+  "timestampMs": 8930,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " ellos,",
+  "startMs": 9370,
+  "endMs": 10030,
+  "timestampMs": 9370,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Hélder",
+  "startMs": 10030,
+  "endMs": 10510,
+  "timestampMs": 10030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Dayan",
+  "startMs": 10510,
+  "endMs": 10890,
+  "timestampMs": 10510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Díaz",
+  "startMs": 10890,
+  "endMs": 11390,
+  "timestampMs": 10890,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 11390,
+  "endMs": 11850,
+  "timestampMs": 11390,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Eddie",
+  "startMs": 11850,
+  "endMs": 12170,
+  "timestampMs": 11850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Herrera,",
+  "startMs": 12170,
+  "endMs": 12530,
+  "timestampMs": 12170,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " nos",
+  "startMs": 12530,
+  "endMs": 12770,
+  "timestampMs": 12530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " entregaron",
+  "startMs": 12770,
+  "endMs": 13350,
+  "timestampMs": 12770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 13350,
+  "endMs": 13690,
+  "timestampMs": 13350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " corriente.",
+  "startMs": 13690,
+  "endMs": 14710,
+  "timestampMs": 13690,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Churo",
+  "startMs": 14710,
+  "endMs": 15030,
+  "timestampMs": 14710,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Díaz",
+  "startMs": 15030,
+  "endMs": 15450,
+  "timestampMs": 15030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 15450,
+  "endMs": 15910,
+  "timestampMs": 15450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Sergio",
+  "startMs": 15910,
+  "endMs": 16150,
+  "timestampMs": 15910,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Vargas,",
+  "startMs": 16150,
+  "endMs": 16730,
+  "timestampMs": 16150,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " una",
+  "startMs": 16730,
+  "endMs": 17210,
+  "timestampMs": 16730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " versión",
+  "startMs": 17210,
+  "endMs": 17510,
+  "timestampMs": 17210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " espectacular",
+  "startMs": 17510,
+  "endMs": 18710,
+  "timestampMs": 17510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 18710,
+  "endMs": 19130,
+  "timestampMs": 18710,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Tik",
+  "startMs": 19130,
+  "endMs": 19470,
+  "timestampMs": 19130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Tokera.",
+  "startMs": 19470,
+  "endMs": 20510,
+  "timestampMs": 19470,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Y",
+  "startMs": 20510,
+  "endMs": 20850,
+  "timestampMs": 20510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " ahora",
+  "startMs": 20850,
+  "endMs": 21470,
+  "timestampMs": 20850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nos",
+  "startMs": 21470,
+  "endMs": 21730,
+  "timestampMs": 21470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " sorprende",
+  "startMs": 21730,
+  "endMs": 22330,
+  "timestampMs": 21730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 22330,
+  "endMs": 22650,
+  "timestampMs": 22330,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mono",
+  "startMs": 22650,
+  "endMs": 22970,
+  "timestampMs": 22650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Zabaleta",
+  "startMs": 22970,
+  "endMs": 23970,
+  "timestampMs": 22970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 23970,
+  "endMs": 24350,
+  "timestampMs": 23970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Quinito",
+  "startMs": 24350,
+  "endMs": 24850,
+  "timestampMs": 24350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Méndez.",
+  "startMs": 24850,
+  "endMs": 25850,
+  "timestampMs": 24850,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Acaban",
+  "startMs": 25850,
+  "endMs": 26250,
+  "timestampMs": 25850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 26250,
+  "endMs": 26470,
+  "timestampMs": 26250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " entregar",
+  "startMs": 26470,
+  "endMs": 27350,
+  "timestampMs": 26470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 27350,
+  "endMs": 27770,
+  "timestampMs": 27350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nueva",
+  "startMs": 27770,
+  "endMs": 28330,
+  "timestampMs": 27770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " versión",
+  "startMs": 28330,
+  "endMs": 28970,
+  "timestampMs": 28330,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 28970,
+  "endMs": 29170,
+  "timestampMs": 28970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 29170,
+  "endMs": 29390,
+  "timestampMs": 29170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " grúa.",
+  "startMs": 29390,
+  "endMs": 30530,
+  "timestampMs": 29390,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Con",
+  "startMs": 30530,
+  "endMs": 30790,
+  "timestampMs": 30530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " estas",
+  "startMs": 30790,
+  "endMs": 31230,
+  "timestampMs": 30790,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " fusiones,",
+  "startMs": 31230,
+  "endMs": 32350,
+  "timestampMs": 31230,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " se",
+  "startMs": 32350,
+  "endMs": 32730,
+  "timestampMs": 32350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " pacta",
+  "startMs": 32730,
+  "endMs": 33190,
+  "timestampMs": 32730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 33190,
+  "endMs": 33390,
+  "timestampMs": 33190,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " hermandad",
+  "startMs": 33390,
+  "endMs": 34370,
+  "timestampMs": 33390,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " entre",
+  "startMs": 34370,
+  "endMs": 34510,
+  "timestampMs": 34370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 34510,
+  "endMs": 34630,
+  "timestampMs": 34510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " vallenato",
+  "startMs": 34610,
+  "endMs": 35510,
+  "timestampMs": 34610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 35510,
+  "endMs": 35690,
+  "timestampMs": 35510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 35690,
+  "endMs": 35890,
+  "timestampMs": 35690,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " merengue",
+  "startMs": 35890,
+  "endMs": 36930,
+  "timestampMs": 35890,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " dominicano.",
+  "startMs": 36930,
+  "endMs": 37720,
+  "timestampMs": 36930,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]
