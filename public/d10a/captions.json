@@ -1,0 +1,970 @@
+[
+ {
+  "text": " El",
+  "startMs": 450,
+  "endMs": 650,
+  "timestampMs": 450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " artista",
+  "startMs": 650,
+  "endMs": 1270,
+  "timestampMs": 650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Antonio",
+  "startMs": 1270,
+  "endMs": 1550,
+  "timestampMs": 1270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Sly",
+  "startMs": 1550,
+  "endMs": 2250,
+  "timestampMs": 1550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " presentó",
+  "startMs": 2250,
+  "endMs": 2870,
+  "timestampMs": 2250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " su",
+  "startMs": 2870,
+  "endMs": 3250,
+  "timestampMs": 2870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nueva",
+  "startMs": 3250,
+  "endMs": 3910,
+  "timestampMs": 3250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canción",
+  "startMs": 3910,
+  "endMs": 4210,
+  "timestampMs": 3910,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " titulada",
+  "startMs": 4210,
+  "endMs": 5410,
+  "timestampMs": 4210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Tan",
+  "startMs": 5530,
+  "endMs": 5950,
+  "timestampMs": 5530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Sensual",
+  "startMs": 5950,
+  "endMs": 7150,
+  "timestampMs": 5950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 7270,
+  "endMs": 7730,
+  "timestampMs": 7270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cuenta",
+  "startMs": 7730,
+  "endMs": 8450,
+  "timestampMs": 7730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 8450,
+  "endMs": 8690,
+  "timestampMs": 8450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " un",
+  "startMs": 8690,
+  "endMs": 9150,
+  "timestampMs": 8690,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " polémico",
+  "startMs": 9150,
+  "endMs": 9930,
+  "timestampMs": 9150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " video",
+  "startMs": 9930,
+  "endMs": 10270,
+  "timestampMs": 9930,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 10270,
+  "endMs": 10410,
+  "timestampMs": 10270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " ha",
+  "startMs": 10410,
+  "endMs": 10930,
+  "timestampMs": 10410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " causado",
+  "startMs": 10930,
+  "endMs": 11430,
+  "timestampMs": 10930,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " reacciones",
+  "startMs": 11430,
+  "endMs": 12630,
+  "timestampMs": 11430,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 12730,
+  "endMs": 13010,
+  "timestampMs": 12730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " las",
+  "startMs": 13010,
+  "endMs": 13830,
+  "timestampMs": 13010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diferentes",
+  "startMs": 13830,
+  "endMs": 14670,
+  "timestampMs": 13830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " redes",
+  "startMs": 14670,
+  "endMs": 15470,
+  "timestampMs": 14670,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " sociales.",
+  "startMs": 15470,
+  "endMs": 16130,
+  "timestampMs": 15470,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Como",
+  "startMs": 16130,
+  "endMs": 16410,
+  "timestampMs": 16130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " todo",
+  "startMs": 16410,
+  "endMs": 16570,
+  "timestampMs": 16410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 16570,
+  "endMs": 16690,
+  "timestampMs": 16570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 16670,
+  "endMs": 16930,
+  "timestampMs": 16670,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " vida,",
+  "startMs": 16930,
+  "endMs": 18130,
+  "timestampMs": 16930,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " comentarios",
+  "startMs": 18130,
+  "endMs": 18790,
+  "timestampMs": 18130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " positivos,",
+  "startMs": 18790,
+  "endMs": 19510,
+  "timestampMs": 18790,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " negativos,",
+  "startMs": 19510,
+  "endMs": 20250,
+  "timestampMs": 19510,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " si",
+  "startMs": 20250,
+  "endMs": 20430,
+  "timestampMs": 20250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " me",
+  "startMs": 20430,
+  "endMs": 20830,
+  "timestampMs": 20430,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " gusta,",
+  "startMs": 20830,
+  "endMs": 21030,
+  "timestampMs": 20830,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " no",
+  "startMs": 21030,
+  "endMs": 21210,
+  "timestampMs": 21030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " me",
+  "startMs": 21210,
+  "endMs": 21530,
+  "timestampMs": 21210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " gusta,",
+  "startMs": 21530,
+  "endMs": 21690,
+  "timestampMs": 21530,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " ¿qué",
+  "startMs": 21690,
+  "endMs": 22010,
+  "timestampMs": 21690,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " pasó",
+  "startMs": 22010,
+  "endMs": 22310,
+  "timestampMs": 22010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " aquí?",
+  "startMs": 22310,
+  "endMs": 22990,
+  "timestampMs": 22310,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Lo",
+  "startMs": 22990,
+  "endMs": 23290,
+  "timestampMs": 22990,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " más",
+  "startMs": 23290,
+  "endMs": 23950,
+  "timestampMs": 23290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " importante",
+  "startMs": 23950,
+  "endMs": 24610,
+  "timestampMs": 23950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " es",
+  "startMs": 24610,
+  "endMs": 24790,
+  "timestampMs": 24610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 24790,
+  "endMs": 25370,
+  "timestampMs": 24790,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Antonio",
+  "startMs": 25370,
+  "endMs": 25650,
+  "timestampMs": 25370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Sly",
+  "startMs": 25650,
+  "endMs": 26610,
+  "timestampMs": 25650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " recibió",
+  "startMs": 26610,
+  "endMs": 27130,
+  "timestampMs": 26610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 27130,
+  "endMs": 27650,
+  "timestampMs": 27130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " apoyo",
+  "startMs": 27650,
+  "endMs": 27870,
+  "timestampMs": 27650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " incondicional",
+  "startMs": 27870,
+  "endMs": 29070,
+  "timestampMs": 27870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 29250,
+  "endMs": 29790,
+  "timestampMs": 29250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cada",
+  "startMs": 29790,
+  "endMs": 30130,
+  "timestampMs": 29790,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " uno",
+  "startMs": 30130,
+  "endMs": 30290,
+  "timestampMs": 30130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 30290,
+  "endMs": 30550,
+  "timestampMs": 30290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " sus",
+  "startMs": 30550,
+  "endMs": 30810,
+  "timestampMs": 30550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " colegas",
+  "startMs": 30810,
+  "endMs": 31370,
+  "timestampMs": 30810,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 31370,
+  "endMs": 31770,
+  "timestampMs": 31370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " se",
+  "startMs": 31770,
+  "endMs": 32170,
+  "timestampMs": 31770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " sumaron",
+  "startMs": 32170,
+  "endMs": 33370,
+  "timestampMs": 32170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " haciendo",
+  "startMs": 33430,
+  "endMs": 33690,
+  "timestampMs": 33430,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 33690,
+  "endMs": 34090,
+  "timestampMs": 33690,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " trending",
+  "startMs": 34090,
+  "endMs": 34530,
+  "timestampMs": 34090,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 34530,
+  "endMs": 34910,
+  "timestampMs": 34530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " video",
+  "startMs": 34910,
+  "endMs": 35330,
+  "timestampMs": 34910,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 35330,
+  "endMs": 35530,
+  "timestampMs": 35330,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 35530,
+  "endMs": 36110,
+  "timestampMs": 35530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canción",
+  "startMs": 36110,
+  "endMs": 36750,
+  "timestampMs": 36110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Tan",
+  "startMs": 36750,
+  "endMs": 37150,
+  "timestampMs": 36750,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Sensual.",
+  "startMs": 37150,
+  "endMs": 38230,
+  "timestampMs": 37150,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Creadores",
+  "startMs": 38230,
+  "endMs": 38770,
+  "timestampMs": 38230,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 38770,
+  "endMs": 39310,
+  "timestampMs": 38770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " contenido,",
+  "startMs": 39310,
+  "endMs": 40130,
+  "timestampMs": 39310,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " artistas,",
+  "startMs": 40130,
+  "endMs": 40710,
+  "timestampMs": 40130,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " acordeoneros,",
+  "startMs": 40710,
+  "endMs": 41510,
+  "timestampMs": 40710,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " hasta",
+  "startMs": 41510,
+  "endMs": 41990,
+  "timestampMs": 41510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " managers",
+  "startMs": 41990,
+  "endMs": 42650,
+  "timestampMs": 41990,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " están",
+  "startMs": 42650,
+  "endMs": 42950,
+  "timestampMs": 42650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " apoyando",
+  "startMs": 42950,
+  "endMs": 43690,
+  "timestampMs": 42950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 43690,
+  "endMs": 44110,
+  "timestampMs": 43690,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Antonio",
+  "startMs": 44110,
+  "endMs": 44290,
+  "timestampMs": 44110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Sly",
+  "startMs": 44290,
+  "endMs": 44650,
+  "timestampMs": 44290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 44650,
+  "endMs": 45030,
+  "timestampMs": 44650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " está",
+  "startMs": 45030,
+  "endMs": 45550,
+  "timestampMs": 45030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " viral,",
+  "startMs": 45550,
+  "endMs": 45870,
+  "timestampMs": 45550,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " señores,",
+  "startMs": 45870,
+  "endMs": 46690,
+  "timestampMs": 45870,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " en",
+  "startMs": 46690,
+  "endMs": 46890,
+  "timestampMs": 46690,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " estos",
+  "startMs": 46890,
+  "endMs": 47330,
+  "timestampMs": 46890,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " momentos",
+  "startMs": 47330,
+  "endMs": 47550,
+  "timestampMs": 47330,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 47550,
+  "endMs": 47670,
+  "timestampMs": 47550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " las",
+  "startMs": 47670,
+  "endMs": 48190,
+  "timestampMs": 47670,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diferentes",
+  "startMs": 48190,
+  "endMs": 49090,
+  "timestampMs": 48190,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " redes",
+  "startMs": 49090,
+  "endMs": 49710,
+  "timestampMs": 49090,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " sociales.",
+  "startMs": 49710,
+  "endMs": 50330,
+  "timestampMs": 49710,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Si",
+  "startMs": 50330,
+  "endMs": 50470,
+  "timestampMs": 50330,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " no",
+  "startMs": 50470,
+  "endMs": 50590,
+  "timestampMs": 50470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lo",
+  "startMs": 50590,
+  "endMs": 50710,
+  "timestampMs": 50590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " han",
+  "startMs": 50690,
+  "endMs": 51010,
+  "timestampMs": 50690,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " visto,",
+  "startMs": 51010,
+  "endMs": 51730,
+  "timestampMs": 51010,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " vayan",
+  "startMs": 51730,
+  "endMs": 52130,
+  "timestampMs": 51730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " al",
+  "startMs": 52130,
+  "endMs": 52410,
+  "timestampMs": 52130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canal",
+  "startMs": 52410,
+  "endMs": 52610,
+  "timestampMs": 52410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 52610,
+  "endMs": 52950,
+  "timestampMs": 52610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " YouTube",
+  "startMs": 52950,
+  "endMs": 53430,
+  "timestampMs": 52950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " o",
+  "startMs": 53430,
+  "endMs": 53550,
+  "timestampMs": 53430,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 53530,
+  "endMs": 53650,
+  "timestampMs": 53530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " las",
+  "startMs": 53630,
+  "endMs": 53850,
+  "timestampMs": 53630,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " redes",
+  "startMs": 53850,
+  "endMs": 54290,
+  "timestampMs": 53850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " sociales",
+  "startMs": 54290,
+  "endMs": 54510,
+  "timestampMs": 54290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 54510,
+  "endMs": 54950,
+  "timestampMs": 54510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Antonio",
+  "startMs": 54950,
+  "endMs": 55150,
+  "timestampMs": 54950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Sly",
+  "startMs": 55150,
+  "endMs": 55830,
+  "timestampMs": 55150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 55830,
+  "endMs": 56150,
+  "timestampMs": 55830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " disfruten",
+  "startMs": 56150,
+  "endMs": 56530,
+  "timestampMs": 56150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 56530,
+  "endMs": 57090,
+  "timestampMs": 56530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canción",
+  "startMs": 57090,
+  "endMs": 58010,
+  "timestampMs": 57090,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Tan",
+  "startMs": 58010,
+  "endMs": 58390,
+  "timestampMs": 58010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Sensual.",
+  "startMs": 58390,
+  "endMs": 59180,
+  "timestampMs": 58390,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]
