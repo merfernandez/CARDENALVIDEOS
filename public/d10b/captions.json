@@ -1,0 +1,626 @@
+[
+ {
+  "text": " Cardenalistas,",
+  "startMs": 2150,
+  "endMs": 3270,
+  "timestampMs": 2150,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " estamos",
+  "startMs": 3270,
+  "endMs": 3470,
+  "timestampMs": 3270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 3470,
+  "endMs": 3770,
+  "timestampMs": 3470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lanzamiento",
+  "startMs": 3770,
+  "endMs": 4730,
+  "timestampMs": 3770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 4730,
+  "endMs": 4990,
+  "timestampMs": 4730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lo",
+  "startMs": 4990,
+  "endMs": 5430,
+  "timestampMs": 4990,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nuevo",
+  "startMs": 5430,
+  "endMs": 5650,
+  "timestampMs": 5430,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 5650,
+  "endMs": 5910,
+  "timestampMs": 5650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Luífer",
+  "startMs": 5910,
+  "endMs": 6550,
+  "timestampMs": 5910,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Cuello",
+  "startMs": 6550,
+  "endMs": 6970,
+  "timestampMs": 6550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 6970,
+  "endMs": 7190,
+  "timestampMs": 6970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Mane",
+  "startMs": 7190,
+  "endMs": 7750,
+  "timestampMs": 7190,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Julián.",
+  "startMs": 7750,
+  "endMs": 8570,
+  "timestampMs": 7750,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Una",
+  "startMs": 8570,
+  "endMs": 9110,
+  "timestampMs": 8570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canción",
+  "startMs": 9110,
+  "endMs": 9810,
+  "timestampMs": 9110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 9810,
+  "endMs": 10130,
+  "timestampMs": 9810,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " corte",
+  "startMs": 10130,
+  "endMs": 10750,
+  "timestampMs": 10130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " carnavalero",
+  "startMs": 10750,
+  "endMs": 11950,
+  "timestampMs": 10750,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " titulado",
+  "startMs": 11970,
+  "endMs": 12970,
+  "timestampMs": 11970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " La",
+  "startMs": 12970,
+  "endMs": 13270,
+  "timestampMs": 12970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Chocha,",
+  "startMs": 13270,
+  "endMs": 13970,
+  "timestampMs": 13270,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " un",
+  "startMs": 13970,
+  "endMs": 14210,
+  "timestampMs": 13970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " bullerengue",
+  "startMs": 14210,
+  "endMs": 15410,
+  "timestampMs": 14210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " adaptado",
+  "startMs": 15490,
+  "endMs": 16530,
+  "timestampMs": 15490,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " al",
+  "startMs": 16530,
+  "endMs": 16930,
+  "timestampMs": 16530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " vallenato.",
+  "startMs": 16930,
+  "endMs": 18130,
+  "timestampMs": 16930,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Desde",
+  "startMs": 18450,
+  "endMs": 18770,
+  "timestampMs": 18450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " ya,",
+  "startMs": 18770,
+  "endMs": 19410,
+  "timestampMs": 18770,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " esta",
+  "startMs": 19410,
+  "endMs": 19930,
+  "timestampMs": 19410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canción",
+  "startMs": 19930,
+  "endMs": 20450,
+  "timestampMs": 19930,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " se",
+  "startMs": 20450,
+  "endMs": 21010,
+  "timestampMs": 20450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " proyecta",
+  "startMs": 21010,
+  "endMs": 21690,
+  "timestampMs": 21010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " como",
+  "startMs": 21690,
+  "endMs": 21910,
+  "timestampMs": 21690,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 21910,
+  "endMs": 22110,
+  "timestampMs": 21910,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " éxito",
+  "startMs": 22110,
+  "endMs": 22550,
+  "timestampMs": 22110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 22550,
+  "endMs": 22750,
+  "timestampMs": 22550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " los",
+  "startMs": 22750,
+  "endMs": 22990,
+  "timestampMs": 22750,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " carnavales",
+  "startMs": 22990,
+  "endMs": 24190,
+  "timestampMs": 22990,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 2027",
+  "startMs": 24390,
+  "endMs": 25590,
+  "timestampMs": 24390,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 25770,
+  "endMs": 25990,
+  "timestampMs": 25770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Luífer",
+  "startMs": 25990,
+  "endMs": 26410,
+  "timestampMs": 25990,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Cuello",
+  "startMs": 26410,
+  "endMs": 27270,
+  "timestampMs": 26410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 27270,
+  "endMs": 27610,
+  "timestampMs": 27270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Mane",
+  "startMs": 27610,
+  "endMs": 28370,
+  "timestampMs": 27610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Julián",
+  "startMs": 28370,
+  "endMs": 28850,
+  "timestampMs": 28370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 28850,
+  "endMs": 29110,
+  "timestampMs": 28850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " vienen",
+  "startMs": 29110,
+  "endMs": 29650,
+  "timestampMs": 29110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " haciendo",
+  "startMs": 29650,
+  "endMs": 30390,
+  "timestampMs": 29650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " una",
+  "startMs": 30390,
+  "endMs": 31070,
+  "timestampMs": 30390,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " expectativa",
+  "startMs": 31070,
+  "endMs": 32070,
+  "timestampMs": 31070,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 32070,
+  "endMs": 32310,
+  "timestampMs": 32070,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " La",
+  "startMs": 32310,
+  "endMs": 32530,
+  "timestampMs": 32310,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Chocha,",
+  "startMs": 32530,
+  "endMs": 33470,
+  "timestampMs": 32530,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " su",
+  "startMs": 33470,
+  "endMs": 33950,
+  "timestampMs": 33470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nueva",
+  "startMs": 33950,
+  "endMs": 34630,
+  "timestampMs": 33950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canción",
+  "startMs": 34630,
+  "endMs": 35250,
+  "timestampMs": 34630,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " para",
+  "startMs": 35250,
+  "endMs": 35570,
+  "timestampMs": 35250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " los",
+  "startMs": 35570,
+  "endMs": 35850,
+  "timestampMs": 35570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " carnavales",
+  "startMs": 35850,
+  "endMs": 37050,
+  "timestampMs": 35850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 2027.",
+  "startMs": 37150,
+  "endMs": 38350,
+  "timestampMs": 37150,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " La",
+  "startMs": 38650,
+  "endMs": 38850,
+  "timestampMs": 38650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Chocha",
+  "startMs": 38850,
+  "endMs": 39610,
+  "timestampMs": 38850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " ya",
+  "startMs": 39610,
+  "endMs": 39810,
+  "timestampMs": 39610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " está",
+  "startMs": 39810,
+  "endMs": 40150,
+  "timestampMs": 39810,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " disponible",
+  "startMs": 40150,
+  "endMs": 40610,
+  "timestampMs": 40150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 40610,
+  "endMs": 40910,
+  "timestampMs": 40610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " todas",
+  "startMs": 40910,
+  "endMs": 41110,
+  "timestampMs": 40910,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " las",
+  "startMs": 41110,
+  "endMs": 41390,
+  "timestampMs": 41110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " plataformas",
+  "startMs": 41390,
+  "endMs": 41950,
+  "timestampMs": 41390,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " digitales",
+  "startMs": 41950,
+  "endMs": 42650,
+  "timestampMs": 41950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 42650,
+  "endMs": 42810,
+  "timestampMs": 42650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 42810,
+  "endMs": 43110,
+  "timestampMs": 42810,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " están",
+  "startMs": 43110,
+  "endMs": 43510,
+  "timestampMs": 43110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " disfrutando",
+  "startMs": 43510,
+  "endMs": 44190,
+  "timestampMs": 43510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 44190,
+  "endMs": 44610,
+  "timestampMs": 44190,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Cardenal",
+  "startMs": 44610,
+  "endMs": 45170,
+  "timestampMs": 44610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Stereo",
+  "startMs": 45170,
+  "endMs": 46190,
+  "timestampMs": 45170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 91.7.",
+  "startMs": 46190,
+  "endMs": 47390,
+  "timestampMs": 46190,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]
