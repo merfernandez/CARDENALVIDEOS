@@ -13,6 +13,7 @@ import { DURACION_MV13_MS, MasVirales13nov } from "./MasVirales13nov";
 import { DURACION_MV20_MS, MasVirales20nov } from "./MasVirales20nov";
 import { DURACION_MV27_MS, MasVirales27nov } from "./MasVirales27nov";
 import { DURACION_MV4DIC_MS, MasVirales4dic } from "./MasVirales4dic";
+import { DURACION_MV11DIC_MS, MasVirales11dic } from "./MasVirales11dic";
 import { HojaLogos, PropuestasMasVirales } from "./PropuestasMasVirales";
 import { NoticiaGamarra } from "./NoticiaGamarra";
 import { NoticiasVallenatas, noticiasSchema } from "./NoticiasVallenatas";
@@ -321,6 +322,14 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
         durationInFrames={Math.round((DURACION_MV4DIC_MS / 1000) * FPS)}
+      />
+      <Composition
+        id="MasVirales-11dic"
+        component={MasVirales11dic}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        durationInFrames={Math.round((DURACION_MV11DIC_MS / 1000) * FPS)}
       />
     </>
   );
