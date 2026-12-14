@@ -1,0 +1,674 @@
+[
+ {
+  "text": " Buenas",
+  "startMs": 850,
+  "endMs": 1270,
+  "timestampMs": 850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " noticias",
+  "startMs": 1270,
+  "endMs": 1890,
+  "timestampMs": 1270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " para",
+  "startMs": 1890,
+  "endMs": 2010,
+  "timestampMs": 1890,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 2010,
+  "endMs": 2190,
+  "timestampMs": 2010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " joven",
+  "startMs": 2190,
+  "endMs": 2570,
+  "timestampMs": 2190,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " artista",
+  "startMs": 2570,
+  "endMs": 3250,
+  "timestampMs": 2570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Jafik",
+  "startMs": 3250,
+  "endMs": 4250,
+  "timestampMs": 3250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " David",
+  "startMs": 4250,
+  "endMs": 4630,
+  "timestampMs": 4250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 4630,
+  "endMs": 5290,
+  "timestampMs": 4630,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " recibió",
+  "startMs": 5290,
+  "endMs": 6490,
+  "timestampMs": 5290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " reconocimiento,",
+  "startMs": 6730,
+  "endMs": 7930,
+  "timestampMs": 6730,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " talento",
+  "startMs": 8450,
+  "endMs": 8910,
+  "timestampMs": 8450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 8910,
+  "endMs": 9250,
+  "timestampMs": 8910,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " proyección",
+  "startMs": 9250,
+  "endMs": 10050,
+  "timestampMs": 9250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " artística",
+  "startMs": 10050,
+  "endMs": 10990,
+  "timestampMs": 10050,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 2026",
+  "startMs": 10990,
+  "endMs": 11950,
+  "timestampMs": 10990,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " otorgado",
+  "startMs": 11950,
+  "endMs": 13090,
+  "timestampMs": 11950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " por",
+  "startMs": 13090,
+  "endMs": 13310,
+  "timestampMs": 13090,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 13310,
+  "endMs": 13550,
+  "timestampMs": 13310,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Cámara",
+  "startMs": 13550,
+  "endMs": 14030,
+  "timestampMs": 13550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Internacional",
+  "startMs": 14030,
+  "endMs": 14790,
+  "timestampMs": 14030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 14790,
+  "endMs": 14910,
+  "timestampMs": 14790,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 14910,
+  "endMs": 15070,
+  "timestampMs": 14910,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Mujer",
+  "startMs": 15070,
+  "endMs": 15770,
+  "timestampMs": 15070,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 15770,
+  "endMs": 16010,
+  "timestampMs": 15770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 16010,
+  "endMs": 16370,
+  "timestampMs": 16010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Congreso",
+  "startMs": 16370,
+  "endMs": 16950,
+  "timestampMs": 16370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 16950,
+  "endMs": 17090,
+  "timestampMs": 16950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 17090,
+  "endMs": 17610,
+  "timestampMs": 17090,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " República",
+  "startMs": 17610,
+  "endMs": 18290,
+  "timestampMs": 17610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 18290,
+  "endMs": 18890,
+  "timestampMs": 18290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Colombia.",
+  "startMs": 18890,
+  "endMs": 19200,
+  "timestampMs": 18890,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " El",
+  "startMs": 19200,
+  "endMs": 19333,
+  "timestampMs": 19200,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " artista",
+  "startMs": 19333,
+  "endMs": 19800,
+  "timestampMs": 19333,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " agradeció",
+  "startMs": 19800,
+  "endMs": 20400,
+  "timestampMs": 19800,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " principalmente",
+  "startMs": 20400,
+  "endMs": 21333,
+  "timestampMs": 20400,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 21333,
+  "endMs": 21453,
+  "timestampMs": 21333,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Dios,",
+  "startMs": 21400,
+  "endMs": 21733,
+  "timestampMs": 21400,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " a",
+  "startMs": 21733,
+  "endMs": 21853,
+  "timestampMs": 21733,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " su",
+  "startMs": 21800,
+  "endMs": 21933,
+  "timestampMs": 21800,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " familia",
+  "startMs": 21933,
+  "endMs": 22400,
+  "timestampMs": 21933,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 22400,
+  "endMs": 22520,
+  "timestampMs": 22400,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 22466,
+  "endMs": 22586,
+  "timestampMs": 22466,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " sus",
+  "startMs": 22533,
+  "endMs": 22733,
+  "timestampMs": 22533,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " seguidores",
+  "startMs": 22733,
+  "endMs": 23400,
+  "timestampMs": 22733,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 23400,
+  "endMs": 23600,
+  "timestampMs": 23400,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lo",
+  "startMs": 23600,
+  "endMs": 23733,
+  "timestampMs": 23600,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " han",
+  "startMs": 23733,
+  "endMs": 23933,
+  "timestampMs": 23733,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " apoyado",
+  "startMs": 23933,
+  "endMs": 24400,
+  "timestampMs": 23933,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " durante",
+  "startMs": 24400,
+  "endMs": 24866,
+  "timestampMs": 24400,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " este",
+  "startMs": 24866,
+  "endMs": 25133,
+  "timestampMs": 24866,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 2026",
+  "startMs": 25133,
+  "endMs": 25400,
+  "timestampMs": 25133,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " donde",
+  "startMs": 25400,
+  "endMs": 25733,
+  "timestampMs": 25400,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lanzó",
+  "startMs": 25733,
+  "endMs": 26066,
+  "timestampMs": 25733,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " su",
+  "startMs": 26066,
+  "endMs": 26200,
+  "timestampMs": 26066,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " primer",
+  "startMs": 26200,
+  "endMs": 26600,
+  "timestampMs": 26200,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " álbum",
+  "startMs": 26600,
+  "endMs": 26933,
+  "timestampMs": 26600,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " musical",
+  "startMs": 26933,
+  "endMs": 27400,
+  "timestampMs": 26933,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " titulado",
+  "startMs": 27400,
+  "endMs": 27933,
+  "timestampMs": 27400,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Zúmbalo.",
+  "startMs": 27933,
+  "endMs": 29133,
+  "timestampMs": 27933,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Jafik",
+  "startMs": 36290,
+  "endMs": 36850,
+  "timestampMs": 36290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " David",
+  "startMs": 36850,
+  "endMs": 37210,
+  "timestampMs": 36850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " se",
+  "startMs": 37210,
+  "endMs": 37730,
+  "timestampMs": 37210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " proyecta",
+  "startMs": 37730,
+  "endMs": 38230,
+  "timestampMs": 37730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " para",
+  "startMs": 38230,
+  "endMs": 38350,
+  "timestampMs": 38230,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 38350,
+  "endMs": 38630,
+  "timestampMs": 38350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 2027",
+  "startMs": 38630,
+  "endMs": 39830,
+  "timestampMs": 38630,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 41170,
+  "endMs": 41930,
+  "timestampMs": 41170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diferentes",
+  "startMs": 41930,
+  "endMs": 42290,
+  "timestampMs": 41930,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " giras",
+  "startMs": 42290,
+  "endMs": 42830,
+  "timestampMs": 42290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nacionales",
+  "startMs": 42830,
+  "endMs": 43230,
+  "timestampMs": 42830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " e",
+  "startMs": 43230,
+  "endMs": 43730,
+  "timestampMs": 43230,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " internacionales.",
+  "startMs": 43730,
+  "endMs": 44550,
+  "timestampMs": 43730,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Sigue",
+  "startMs": 44550,
+  "endMs": 44890,
+  "timestampMs": 44550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " actuando",
+  "startMs": 44890,
+  "endMs": 45710,
+  "timestampMs": 44890,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 45710,
+  "endMs": 45950,
+  "timestampMs": 45710,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " este",
+  "startMs": 45950,
+  "endMs": 46290,
+  "timestampMs": 45950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mes",
+  "startMs": 46290,
+  "endMs": 46470,
+  "timestampMs": 46290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 46470,
+  "endMs": 46670,
+  "timestampMs": 46470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diciembre",
+  "startMs": 46670,
+  "endMs": 47250,
+  "timestampMs": 46670,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " por",
+  "startMs": 47250,
+  "endMs": 47650,
+  "timestampMs": 47250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " toda",
+  "startMs": 47650,
+  "endMs": 48610,
+  "timestampMs": 47650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Colombia.",
+  "startMs": 48610,
+  "endMs": 49200,
+  "timestampMs": 48610,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " ¡Gracias!",
+  "startMs": 49200,
+  "endMs": 50280,
+  "timestampMs": 49200,
+  "confidence": null,
+  "pageBreakAfter": false
+ }
+]
