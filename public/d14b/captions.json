@@ -1,0 +1,650 @@
+[
+ {
+  "text": " lunes",
+  "startMs": 1330,
+  "endMs": 1930,
+  "timestampMs": 1330,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " inicio",
+  "startMs": 1930,
+  "endMs": 2270,
+  "timestampMs": 1930,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 2270,
+  "endMs": 2590,
+  "timestampMs": 2270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " semana",
+  "startMs": 2590,
+  "endMs": 3050,
+  "timestampMs": 2590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " tenemos",
+  "startMs": 3050,
+  "endMs": 3290,
+  "timestampMs": 3050,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 3290,
+  "endMs": 3670,
+  "timestampMs": 3290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " recordar",
+  "startMs": 3670,
+  "endMs": 4010,
+  "timestampMs": 3670,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " un",
+  "startMs": 4010,
+  "endMs": 4430,
+  "timestampMs": 4010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " clásico",
+  "startMs": 4430,
+  "endMs": 5230,
+  "timestampMs": 4430,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " vallenato",
+  "startMs": 5230,
+  "endMs": 6110,
+  "timestampMs": 5230,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 6110,
+  "endMs": 6510,
+  "timestampMs": 6110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " esta",
+  "startMs": 6510,
+  "endMs": 7550,
+  "timestampMs": 6510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " temporada",
+  "startMs": 7550,
+  "endMs": 8010,
+  "timestampMs": 7550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " se",
+  "startMs": 8010,
+  "endMs": 8390,
+  "timestampMs": 8010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " trata",
+  "startMs": 8390,
+  "endMs": 9150,
+  "timestampMs": 8390,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 9150,
+  "endMs": 9710,
+  "timestampMs": 9150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mensaje",
+  "startMs": 9710,
+  "endMs": 10310,
+  "timestampMs": 9710,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 10310,
+  "endMs": 10810,
+  "timestampMs": 10310,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " navidad",
+  "startMs": 10810,
+  "endMs": 11590,
+  "timestampMs": 10810,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 11590,
+  "endMs": 11910,
+  "timestampMs": 11590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cumple",
+  "startMs": 11910,
+  "endMs": 13110,
+  "timestampMs": 11910,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 46",
+  "startMs": 13590,
+  "endMs": 14570,
+  "timestampMs": 13590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " años",
+  "startMs": 14570,
+  "endMs": 15210,
+  "timestampMs": 14570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 15210,
+  "endMs": 15410,
+  "timestampMs": 15210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 15410,
+  "endMs": 15870,
+  "timestampMs": 15410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " corazón",
+  "startMs": 15870,
+  "endMs": 16130,
+  "timestampMs": 15870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 16130,
+  "endMs": 16350,
+  "timestampMs": 16130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " los",
+  "startMs": 16350,
+  "endMs": 16590,
+  "timestampMs": 16350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " hogares",
+  "startMs": 16590,
+  "endMs": 17550,
+  "timestampMs": 16590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " colombianos",
+  "startMs": 17550,
+  "endMs": 18750,
+  "timestampMs": 17550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " así",
+  "startMs": 18770,
+  "endMs": 18970,
+  "timestampMs": 18770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lo",
+  "startMs": 18970,
+  "endMs": 19430,
+  "timestampMs": 18970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " recordó",
+  "startMs": 19430,
+  "endMs": 19890,
+  "timestampMs": 19430,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " su",
+  "startMs": 19890,
+  "endMs": 20290,
+  "timestampMs": 19890,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " compositor",
+  "startMs": 20290,
+  "endMs": 21450,
+  "timestampMs": 20290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " rosendo",
+  "startMs": 21450,
+  "endMs": 22310,
+  "timestampMs": 21450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " romero",
+  "startMs": 22310,
+  "endMs": 23370,
+  "timestampMs": 22310,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " recordemos",
+  "startMs": 23370,
+  "endMs": 23790,
+  "timestampMs": 23370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 23790,
+  "endMs": 23970,
+  "timestampMs": 23790,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " esta",
+  "startMs": 23970,
+  "endMs": 24310,
+  "timestampMs": 23970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canción",
+  "startMs": 24310,
+  "endMs": 24610,
+  "timestampMs": 24310,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " fue",
+  "startMs": 24610,
+  "endMs": 25030,
+  "timestampMs": 24610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lanzada",
+  "startMs": 25030,
+  "endMs": 25490,
+  "timestampMs": 25030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 25490,
+  "endMs": 25610,
+  "timestampMs": 25490,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 25590,
+  "endMs": 25830,
+  "timestampMs": 25590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " año",
+  "startMs": 25830,
+  "endMs": 26790,
+  "timestampMs": 25830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 1980",
+  "startMs": 26790,
+  "endMs": 27990,
+  "timestampMs": 26790,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " por",
+  "startMs": 28010,
+  "endMs": 28290,
+  "timestampMs": 28010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diomedes",
+  "startMs": 28290,
+  "endMs": 29130,
+  "timestampMs": 28290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " días",
+  "startMs": 29130,
+  "endMs": 29490,
+  "timestampMs": 29130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 29490,
+  "endMs": 29870,
+  "timestampMs": 29490,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nicolás",
+  "startMs": 29870,
+  "endMs": 30510,
+  "timestampMs": 29870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " elías",
+  "startMs": 30510,
+  "endMs": 31150,
+  "timestampMs": 30510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " colacho",
+  "startMs": 31150,
+  "endMs": 31610,
+  "timestampMs": 31150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mendoza",
+  "startMs": 31610,
+  "endMs": 32710,
+  "timestampMs": 31610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " hay",
+  "startMs": 32710,
+  "endMs": 32870,
+  "timestampMs": 32710,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " una",
+  "startMs": 32870,
+  "endMs": 33070,
+  "timestampMs": 32870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " crónica",
+  "startMs": 33070,
+  "endMs": 34030,
+  "timestampMs": 33070,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " hoy",
+  "startMs": 34030,
+  "endMs": 34470,
+  "timestampMs": 34030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 34470,
+  "endMs": 34730,
+  "timestampMs": 34470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diario",
+  "startMs": 34730,
+  "endMs": 35170,
+  "timestampMs": 34730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 35170,
+  "endMs": 35510,
+  "timestampMs": 35170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " norte",
+  "startMs": 35510,
+  "endMs": 36170,
+  "timestampMs": 35510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 36170,
+  "endMs": 36470,
+  "timestampMs": 36170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " periodista",
+  "startMs": 36470,
+  "endMs": 37130,
+  "timestampMs": 36470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " juan",
+  "startMs": 37130,
+  "endMs": 37530,
+  "timestampMs": 37130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " rincón",
+  "startMs": 37530,
+  "endMs": 38230,
+  "timestampMs": 37530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " vanegas",
+  "startMs": 38230,
+  "endMs": 39310,
+  "timestampMs": 38230,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " donde",
+  "startMs": 39310,
+  "endMs": 39590,
+  "timestampMs": 39310,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " da",
+  "startMs": 39590,
+  "endMs": 40050,
+  "timestampMs": 39590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mayores",
+  "startMs": 40050,
+  "endMs": 40590,
+  "timestampMs": 40050,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " detalles",
+  "startMs": 40590,
+  "endMs": 41110,
+  "timestampMs": 40590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 41110,
+  "endMs": 41270,
+  "timestampMs": 41110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 41270,
+  "endMs": 41590,
+  "timestampMs": 41270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " compositor",
+  "startMs": 41590,
+  "endMs": 42590,
+  "timestampMs": 41590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " rosendo",
+  "startMs": 42590,
+  "endMs": 43090,
+  "timestampMs": 42590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " romero",
+  "startMs": 43090,
+  "endMs": 43810,
+  "timestampMs": 43090,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " sobre",
+  "startMs": 43810,
+  "endMs": 44250,
+  "timestampMs": 43810,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mensaje",
+  "startMs": 44250,
+  "endMs": 45270,
+  "timestampMs": 44250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 45270,
+  "endMs": 45710,
+  "timestampMs": 45270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " navidad",
+  "startMs": 45710,
+  "endMs": 46160,
+  "timestampMs": 45710,
+  "confidence": null,
+  "pageBreakAfter": false
+ }
+]
