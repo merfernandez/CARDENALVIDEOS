@@ -81,6 +81,9 @@ import { plan as d10bv1 } from "./videos/d10b-v1";
 import { plan as d14av1 } from "./videos/d14a-v1";
 import { plan as d14bv1 } from "./videos/d14b-v1";
 import { plan as d14cv1 } from "./videos/d14c-v1";
+import { plan as d16av1 } from "./videos/d16a-v1";
+import { plan as d16bv1 } from "./videos/d16b-v1";
+import { plan as d16cv1 } from "./videos/d16c-v1";
 
 type Tramo = { desdeMs: number; hastaMs: number };
 export type TarjetaPlan = Tramo &
@@ -181,6 +184,9 @@ export const PLANES_HOY = {
   d14av1,
   d14bv1,
   d14cv1,
+  d16av1,
+  d16bv1,
+  d16cv1,
 };
 
 export const noticiaHoySchema = z.object({
