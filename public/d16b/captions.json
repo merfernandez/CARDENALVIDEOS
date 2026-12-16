@@ -1,0 +1,818 @@
+[
+ {
+  "text": " Les",
+  "startMs": 1010,
+  "endMs": 1170,
+  "timestampMs": 1010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cuento",
+  "startMs": 1170,
+  "endMs": 1470,
+  "timestampMs": 1170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 1470,
+  "endMs": 1610,
+  "timestampMs": 1470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Iván",
+  "startMs": 1610,
+  "endMs": 1910,
+  "timestampMs": 1610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Villazón,",
+  "startMs": 1910,
+  "endMs": 2390,
+  "timestampMs": 1910,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " el",
+  "startMs": 2390,
+  "endMs": 2750,
+  "timestampMs": 2390,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cantor",
+  "startMs": 2750,
+  "endMs": 3090,
+  "timestampMs": 2750,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 3090,
+  "endMs": 3430,
+  "timestampMs": 3090,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cantores,",
+  "startMs": 3430,
+  "endMs": 4050,
+  "timestampMs": 3430,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " será",
+  "startMs": 4050,
+  "endMs": 4210,
+  "timestampMs": 4050,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 4210,
+  "endMs": 4470,
+  "timestampMs": 4210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " artista",
+  "startMs": 4470,
+  "endMs": 5030,
+  "timestampMs": 4470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " estelar",
+  "startMs": 5030,
+  "endMs": 5530,
+  "timestampMs": 5030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 5530,
+  "endMs": 5650,
+  "timestampMs": 5530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 5630,
+  "endMs": 5830,
+  "timestampMs": 5630,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " gran",
+  "startMs": 5830,
+  "endMs": 6110,
+  "timestampMs": 5830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " inauguración",
+  "startMs": 6110,
+  "endMs": 6770,
+  "timestampMs": 6110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 6770,
+  "endMs": 7230,
+  "timestampMs": 6770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Centro",
+  "startMs": 7230,
+  "endMs": 7970,
+  "timestampMs": 7230,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Cultural",
+  "startMs": 7970,
+  "endMs": 8230,
+  "timestampMs": 7970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 8230,
+  "endMs": 8350,
+  "timestampMs": 8230,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 8350,
+  "endMs": 8550,
+  "timestampMs": 8350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Música",
+  "startMs": 8550,
+  "endMs": 9050,
+  "timestampMs": 8550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Vallenata",
+  "startMs": 9050,
+  "endMs": 10150,
+  "timestampMs": 9050,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 10150,
+  "endMs": 10370,
+  "timestampMs": 10150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 10370,
+  "endMs": 10830,
+  "timestampMs": 10370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " capital",
+  "startMs": 10830,
+  "endMs": 11330,
+  "timestampMs": 10830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mundial",
+  "startMs": 11330,
+  "endMs": 11590,
+  "timestampMs": 11330,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 11590,
+  "endMs": 11750,
+  "timestampMs": 11590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " vallenato",
+  "startMs": 11750,
+  "endMs": 12630,
+  "timestampMs": 11750,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Valledupar.",
+  "startMs": 12630,
+  "endMs": 13830,
+  "timestampMs": 12630,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Este",
+  "startMs": 14370,
+  "endMs": 15090,
+  "timestampMs": 14370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " acontecimiento",
+  "startMs": 15090,
+  "endMs": 16030,
+  "timestampMs": 15090,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " se",
+  "startMs": 16030,
+  "endMs": 16250,
+  "timestampMs": 16030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " llevará",
+  "startMs": 16250,
+  "endMs": 16490,
+  "timestampMs": 16250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 16490,
+  "endMs": 16730,
+  "timestampMs": 16490,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cabo",
+  "startMs": 16730,
+  "endMs": 17370,
+  "timestampMs": 16730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 17370,
+  "endMs": 17990,
+  "timestampMs": 17370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " próximo",
+  "startMs": 17990,
+  "endMs": 18990,
+  "timestampMs": 17990,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 21",
+  "startMs": 18990,
+  "endMs": 19550,
+  "timestampMs": 18990,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 19550,
+  "endMs": 19830,
+  "timestampMs": 19550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diciembre,",
+  "startMs": 19830,
+  "endMs": 20490,
+  "timestampMs": 19830,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " donde",
+  "startMs": 20490,
+  "endMs": 20750,
+  "timestampMs": 20490,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Iván",
+  "startMs": 20750,
+  "endMs": 21110,
+  "timestampMs": 20750,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Villazón",
+  "startMs": 21110,
+  "endMs": 22310,
+  "timestampMs": 21110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " prepara",
+  "startMs": 22350,
+  "endMs": 22810,
+  "timestampMs": 22350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " un",
+  "startMs": 22810,
+  "endMs": 23210,
+  "timestampMs": 22810,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " show",
+  "startMs": 23210,
+  "endMs": 23970,
+  "timestampMs": 23210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " musical",
+  "startMs": 23970,
+  "endMs": 24670,
+  "timestampMs": 23970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " fuera",
+  "startMs": 24670,
+  "endMs": 24870,
+  "timestampMs": 24670,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 24870,
+  "endMs": 25190,
+  "timestampMs": 24870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " serie.",
+  "startMs": 25190,
+  "endMs": 26110,
+  "timestampMs": 25190,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Además,",
+  "startMs": 26110,
+  "endMs": 26690,
+  "timestampMs": 26110,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " que",
+  "startMs": 26690,
+  "endMs": 26810,
+  "timestampMs": 26690,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 26790,
+  "endMs": 26950,
+  "timestampMs": 26790,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " artista",
+  "startMs": 26950,
+  "endMs": 27290,
+  "timestampMs": 26950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Iván",
+  "startMs": 27290,
+  "endMs": 27590,
+  "timestampMs": 27290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Villazón",
+  "startMs": 27590,
+  "endMs": 28370,
+  "timestampMs": 27590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " prepara",
+  "startMs": 28370,
+  "endMs": 28790,
+  "timestampMs": 28370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 28790,
+  "endMs": 29210,
+  "timestampMs": 28790,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " expectativa",
+  "startMs": 29210,
+  "endMs": 29850,
+  "timestampMs": 29210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 29850,
+  "endMs": 30030,
+  "timestampMs": 29850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lo",
+  "startMs": 30030,
+  "endMs": 30230,
+  "timestampMs": 30030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 30230,
+  "endMs": 30590,
+  "timestampMs": 30230,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " será",
+  "startMs": 30590,
+  "endMs": 31350,
+  "timestampMs": 30590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " su",
+  "startMs": 31350,
+  "endMs": 31550,
+  "timestampMs": 31350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " más",
+  "startMs": 31550,
+  "endMs": 31830,
+  "timestampMs": 31550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " reciente",
+  "startMs": 31830,
+  "endMs": 32810,
+  "timestampMs": 31830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " producción",
+  "startMs": 32810,
+  "endMs": 33870,
+  "timestampMs": 32810,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " musical",
+  "startMs": 33870,
+  "endMs": 34210,
+  "timestampMs": 33870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 34210,
+  "endMs": 34630,
+  "timestampMs": 34210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " saldrá",
+  "startMs": 34630,
+  "endMs": 34910,
+  "timestampMs": 34630,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " al",
+  "startMs": 34910,
+  "endMs": 35350,
+  "timestampMs": 34910,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mercado",
+  "startMs": 35350,
+  "endMs": 36190,
+  "timestampMs": 35350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 36190,
+  "endMs": 36850,
+  "timestampMs": 36190,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " próximo",
+  "startMs": 36850,
+  "endMs": 38030,
+  "timestampMs": 36850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 14",
+  "startMs": 38030,
+  "endMs": 38490,
+  "timestampMs": 38030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 38490,
+  "endMs": 38670,
+  "timestampMs": 38490,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " enero,",
+  "startMs": 38670,
+  "endMs": 39430,
+  "timestampMs": 38670,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " arrancando",
+  "startMs": 39430,
+  "endMs": 40570,
+  "timestampMs": 39430,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 40570,
+  "endMs": 40790,
+  "timestampMs": 40570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 2027.",
+  "startMs": 40790,
+  "endMs": 41990,
+  "timestampMs": 40790,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Y",
+  "startMs": 41990,
+  "endMs": 42110,
+  "timestampMs": 41990,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 42110,
+  "endMs": 42510,
+  "timestampMs": 42110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canción",
+  "startMs": 42510,
+  "endMs": 42770,
+  "timestampMs": 42510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " por",
+  "startMs": 42770,
+  "endMs": 42970,
+  "timestampMs": 42770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " ti",
+  "startMs": 42970,
+  "endMs": 43230,
+  "timestampMs": 42970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " está",
+  "startMs": 43230,
+  "endMs": 43470,
+  "timestampMs": 43230,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " sonando",
+  "startMs": 43470,
+  "endMs": 43930,
+  "timestampMs": 43470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " fuertemente",
+  "startMs": 43930,
+  "endMs": 44550,
+  "timestampMs": 43930,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 44550,
+  "endMs": 44710,
+  "timestampMs": 44550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " emisoras",
+  "startMs": 44710,
+  "endMs": 45570,
+  "timestampMs": 44710,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 45570,
+  "endMs": 46110,
+  "timestampMs": 45570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " plataformas",
+  "startMs": 46110,
+  "endMs": 46970,
+  "timestampMs": 46110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " digitales",
+  "startMs": 46970,
+  "endMs": 47530,
+  "timestampMs": 46970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 47530,
+  "endMs": 47670,
+  "timestampMs": 47530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 47670,
+  "endMs": 47930,
+  "timestampMs": 47670,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cantor",
+  "startMs": 47930,
+  "endMs": 48170,
+  "timestampMs": 47930,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 48170,
+  "endMs": 48370,
+  "timestampMs": 48170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cantores,",
+  "startMs": 48370,
+  "endMs": 49430,
+  "timestampMs": 48370,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Iván",
+  "startMs": 49430,
+  "endMs": 49810,
+  "timestampMs": 49430,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Villazón.",
+  "startMs": 49810,
+  "endMs": 50460,
+  "timestampMs": 49810,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]
