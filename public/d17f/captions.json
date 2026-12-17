@@ -1,0 +1,666 @@
+[
+ {
+  "text": " El",
+  "startMs": 790,
+  "endMs": 970,
+  "timestampMs": 790,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " príncipe",
+  "startMs": 970,
+  "endMs": 1670,
+  "timestampMs": 970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Farid",
+  "startMs": 1670,
+  "endMs": 2150,
+  "timestampMs": 1670,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Leonardo",
+  "startMs": 2150,
+  "endMs": 2530,
+  "timestampMs": 2150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Ortiz",
+  "startMs": 2530,
+  "endMs": 3070,
+  "timestampMs": 2530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cumpliendo",
+  "startMs": 3070,
+  "endMs": 3610,
+  "timestampMs": 3070,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 3610,
+  "endMs": 3870,
+  "timestampMs": 3610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " una",
+  "startMs": 3870,
+  "endMs": 4410,
+  "timestampMs": 3870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " maratónica",
+  "startMs": 4410,
+  "endMs": 5390,
+  "timestampMs": 4410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " gira",
+  "startMs": 5390,
+  "endMs": 5730,
+  "timestampMs": 5390,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 5730,
+  "endMs": 6410,
+  "timestampMs": 5730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " presentaciones",
+  "startMs": 6410,
+  "endMs": 7490,
+  "timestampMs": 6410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 7490,
+  "endMs": 7690,
+  "timestampMs": 7490,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " arrancó",
+  "startMs": 7690,
+  "endMs": 8530,
+  "timestampMs": 7690,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 8530,
+  "endMs": 9010,
+  "timestampMs": 8530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " pasado",
+  "startMs": 9010,
+  "endMs": 9410,
+  "timestampMs": 9010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 3",
+  "startMs": 9410,
+  "endMs": 9610,
+  "timestampMs": 9410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 9610,
+  "endMs": 9890,
+  "timestampMs": 9610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diciembre",
+  "startMs": 9890,
+  "endMs": 10370,
+  "timestampMs": 9890,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 10370,
+  "endMs": 10530,
+  "timestampMs": 10370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " va",
+  "startMs": 10530,
+  "endMs": 10750,
+  "timestampMs": 10530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " hasta",
+  "startMs": 10750,
+  "endMs": 11010,
+  "timestampMs": 10750,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 11010,
+  "endMs": 11430,
+  "timestampMs": 11010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 20.",
+  "startMs": 11430,
+  "endMs": 12150,
+  "timestampMs": 11430,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Total",
+  "startMs": 12150,
+  "endMs": 12370,
+  "timestampMs": 12150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " de",
+  "startMs": 12370,
+  "endMs": 12970,
+  "timestampMs": 12370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 17",
+  "startMs": 12970,
+  "endMs": 13690,
+  "timestampMs": 12970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " presentaciones.",
+  "startMs": 13690,
+  "endMs": 14890,
+  "timestampMs": 13690,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " El",
+  "startMs": 14970,
+  "endMs": 15210,
+  "timestampMs": 14970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " príncipe",
+  "startMs": 15210,
+  "endMs": 16370,
+  "timestampMs": 15210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Farid",
+  "startMs": 16370,
+  "endMs": 16990,
+  "timestampMs": 16370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Leonardo",
+  "startMs": 16990,
+  "endMs": 17290,
+  "timestampMs": 16990,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 17290,
+  "endMs": 17590,
+  "timestampMs": 17290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " sus",
+  "startMs": 17590,
+  "endMs": 17950,
+  "timestampMs": 17590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " seguidores",
+  "startMs": 17950,
+  "endMs": 18590,
+  "timestampMs": 17950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " le",
+  "startMs": 18590,
+  "endMs": 18830,
+  "timestampMs": 18590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " están",
+  "startMs": 18830,
+  "endMs": 19150,
+  "timestampMs": 18830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " pidiendo",
+  "startMs": 19150,
+  "endMs": 19650,
+  "timestampMs": 19150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 19650,
+  "endMs": 19910,
+  "timestampMs": 19650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " redes",
+  "startMs": 19910,
+  "endMs": 20450,
+  "timestampMs": 19910,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " sociales.",
+  "startMs": 20450,
+  "endMs": 21170,
+  "timestampMs": 20450,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Ajá,",
+  "startMs": 21170,
+  "endMs": 21430,
+  "timestampMs": 21170,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " y",
+  "startMs": 21430,
+  "endMs": 21950,
+  "timestampMs": 21430,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " entonces,",
+  "startMs": 21950,
+  "endMs": 22530,
+  "timestampMs": 21950,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " ¿pa'",
+  "startMs": 22530,
+  "endMs": 23010,
+  "timestampMs": 22530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cuándo",
+  "startMs": 23010,
+  "endMs": 23510,
+  "timestampMs": 23010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 23510,
+  "endMs": 23810,
+  "timestampMs": 23510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " CD?",
+  "startMs": 23810,
+  "endMs": 24490,
+  "timestampMs": 23810,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Ya",
+  "startMs": 24490,
+  "endMs": 24670,
+  "timestampMs": 24490,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 24670,
+  "endMs": 25130,
+  "timestampMs": 24670,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " producción",
+  "startMs": 25130,
+  "endMs": 25450,
+  "timestampMs": 25130,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " está",
+  "startMs": 25450,
+  "endMs": 25810,
+  "timestampMs": 25450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lista,",
+  "startMs": 25810,
+  "endMs": 26030,
+  "timestampMs": 25810,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " está",
+  "startMs": 26030,
+  "endMs": 26410,
+  "timestampMs": 26030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cantada,",
+  "startMs": 26410,
+  "endMs": 27270,
+  "timestampMs": 26410,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " tiene",
+  "startMs": 27270,
+  "endMs": 27530,
+  "timestampMs": 27270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " animaciones,",
+  "startMs": 27530,
+  "endMs": 28290,
+  "timestampMs": 27530,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " tiene",
+  "startMs": 28290,
+  "endMs": 28550,
+  "timestampMs": 28290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " saludo,",
+  "startMs": 28550,
+  "endMs": 29050,
+  "timestampMs": 28550,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " pero",
+  "startMs": 29050,
+  "endMs": 29770,
+  "timestampMs": 29050,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 29770,
+  "endMs": 30030,
+  "timestampMs": 29770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " artista",
+  "startMs": 30030,
+  "endMs": 30630,
+  "timestampMs": 30030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " no",
+  "startMs": 30630,
+  "endMs": 30950,
+  "timestampMs": 30630,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " se",
+  "startMs": 30950,
+  "endMs": 31070,
+  "timestampMs": 30950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " ha",
+  "startMs": 31030,
+  "endMs": 31410,
+  "timestampMs": 31030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " decidido.",
+  "startMs": 31410,
+  "endMs": 32090,
+  "timestampMs": 31410,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " ¿Será",
+  "startMs": 32090,
+  "endMs": 32450,
+  "timestampMs": 32090,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 32450,
+  "endMs": 32650,
+  "timestampMs": 32450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " viene",
+  "startMs": 32650,
+  "endMs": 32830,
+  "timestampMs": 32650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " una",
+  "startMs": 32830,
+  "endMs": 33090,
+  "timestampMs": 32830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " sorpresa",
+  "startMs": 33090,
+  "endMs": 34090,
+  "timestampMs": 33090,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " antes",
+  "startMs": 34090,
+  "endMs": 34430,
+  "timestampMs": 34090,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 34430,
+  "endMs": 35110,
+  "timestampMs": 34430,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " finalice",
+  "startMs": 35110,
+  "endMs": 35450,
+  "timestampMs": 35110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 35450,
+  "endMs": 35610,
+  "timestampMs": 35450,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " año?",
+  "startMs": 35610,
+  "endMs": 36150,
+  "timestampMs": 35610,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Póngase",
+  "startMs": 36150,
+  "endMs": 36770,
+  "timestampMs": 36150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " pilas,",
+  "startMs": 36770,
+  "endMs": 37010,
+  "timestampMs": 36770,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " mi",
+  "startMs": 37010,
+  "endMs": 37170,
+  "timestampMs": 37010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " querido",
+  "startMs": 37170,
+  "endMs": 37690,
+  "timestampMs": 37170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Farid",
+  "startMs": 37690,
+  "endMs": 38230,
+  "timestampMs": 37690,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Leonardo",
+  "startMs": 38230,
+  "endMs": 38890,
+  "timestampMs": 38230,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Ortiz.",
+  "startMs": 38890,
+  "endMs": 39340,
+  "timestampMs": 38890,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]
