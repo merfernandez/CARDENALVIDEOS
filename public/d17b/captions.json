@@ -1,0 +1,530 @@
+[
+ {
+  "text": " les",
+  "startMs": 1750,
+  "endMs": 1970,
+  "timestampMs": 1750,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cuento",
+  "startMs": 1970,
+  "endMs": 2290,
+  "timestampMs": 1970,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 2290,
+  "endMs": 2410,
+  "timestampMs": 2290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 2410,
+  "endMs": 2770,
+  "timestampMs": 2410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " tendencia",
+  "startMs": 2770,
+  "endMs": 3410,
+  "timestampMs": 2770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 3410,
+  "endMs": 3590,
+  "timestampMs": 3410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " álbum",
+  "startMs": 3590,
+  "endMs": 4030,
+  "timestampMs": 3590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " luchador",
+  "startMs": 4030,
+  "endMs": 4830,
+  "timestampMs": 4030,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " no",
+  "startMs": 4830,
+  "endMs": 5190,
+  "timestampMs": 4830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " se",
+  "startMs": 5190,
+  "endMs": 5530,
+  "timestampMs": 5190,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " detiene",
+  "startMs": 5530,
+  "endMs": 6170,
+  "timestampMs": 5530,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " peter",
+  "startMs": 6170,
+  "endMs": 6810,
+  "timestampMs": 6170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " manjerez",
+  "startMs": 6810,
+  "endMs": 7730,
+  "timestampMs": 6810,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " está",
+  "startMs": 7730,
+  "endMs": 7890,
+  "timestampMs": 7730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " muy",
+  "startMs": 7890,
+  "endMs": 8270,
+  "timestampMs": 7890,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " contento",
+  "startMs": 8270,
+  "endMs": 8790,
+  "timestampMs": 8270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " por",
+  "startMs": 8790,
+  "endMs": 9010,
+  "timestampMs": 8790,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " los",
+  "startMs": 9010,
+  "endMs": 9270,
+  "timestampMs": 9010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mensajes",
+  "startMs": 9270,
+  "endMs": 9710,
+  "timestampMs": 9270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 9710,
+  "endMs": 9830,
+  "timestampMs": 9710,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " le",
+  "startMs": 9830,
+  "endMs": 10050,
+  "timestampMs": 9830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " llegan",
+  "startMs": 10050,
+  "endMs": 10430,
+  "timestampMs": 10050,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 10430,
+  "endMs": 10590,
+  "timestampMs": 10430,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " diario",
+  "startMs": 10590,
+  "endMs": 11290,
+  "timestampMs": 10590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " y",
+  "startMs": 11290,
+  "endMs": 11490,
+  "timestampMs": 11290,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " los",
+  "startMs": 11490,
+  "endMs": 11950,
+  "timestampMs": 11490,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " reportes",
+  "startMs": 11950,
+  "endMs": 12570,
+  "timestampMs": 11950,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 12570,
+  "endMs": 12870,
+  "timestampMs": 12570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nivel",
+  "startMs": 12870,
+  "endMs": 13630,
+  "timestampMs": 12870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nacional",
+  "startMs": 13630,
+  "endMs": 14390,
+  "timestampMs": 13630,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 14390,
+  "endMs": 14650,
+  "timestampMs": 14390,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " una",
+  "startMs": 14650,
+  "endMs": 15110,
+  "timestampMs": 14650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " canción",
+  "startMs": 15110,
+  "endMs": 15350,
+  "timestampMs": 15110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 15350,
+  "endMs": 15630,
+  "timestampMs": 15350,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " está",
+  "startMs": 15630,
+  "endMs": 15870,
+  "timestampMs": 15630,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " abanderando",
+  "startMs": 15870,
+  "endMs": 16870,
+  "timestampMs": 15870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " su",
+  "startMs": 16870,
+  "endMs": 17410,
+  "timestampMs": 16870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " producción",
+  "startMs": 17410,
+  "endMs": 17830,
+  "timestampMs": 17410,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " luchador",
+  "startMs": 17830,
+  "endMs": 19010,
+  "timestampMs": 17830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " llamada",
+  "startMs": 19010,
+  "endMs": 19770,
+  "timestampMs": 19010,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " yo",
+  "startMs": 19770,
+  "endMs": 20250,
+  "timestampMs": 19770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " soy",
+  "startMs": 20250,
+  "endMs": 20770,
+  "timestampMs": 20250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " feliz",
+  "startMs": 20770,
+  "endMs": 21110,
+  "timestampMs": 20770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " que",
+  "startMs": 21110,
+  "endMs": 21310,
+  "timestampMs": 21110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " peter",
+  "startMs": 21310,
+  "endMs": 22070,
+  "timestampMs": 21310,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " la",
+  "startMs": 22070,
+  "endMs": 22310,
+  "timestampMs": 22070,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " está",
+  "startMs": 22310,
+  "endMs": 22870,
+  "timestampMs": 22310,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " interpretando",
+  "startMs": 22870,
+  "endMs": 23390,
+  "timestampMs": 22870,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " en",
+  "startMs": 23390,
+  "endMs": 23690,
+  "timestampMs": 23390,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cada",
+  "startMs": 23690,
+  "endMs": 24570,
+  "timestampMs": 23690,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " presentación",
+  "startMs": 24570,
+  "endMs": 25770,
+  "timestampMs": 24570,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " el",
+  "startMs": 25830,
+  "endMs": 26070,
+  "timestampMs": 25830,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " caballero",
+  "startMs": 26070,
+  "endMs": 26470,
+  "timestampMs": 26070,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " del",
+  "startMs": 26470,
+  "endMs": 26590,
+  "timestampMs": 26470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " vallenato",
+  "startMs": 26590,
+  "endMs": 27430,
+  "timestampMs": 26590,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cumpliendo",
+  "startMs": 27430,
+  "endMs": 28210,
+  "timestampMs": 27430,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " compromisos",
+  "startMs": 28210,
+  "endMs": 28850,
+  "timestampMs": 28210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " artísticos",
+  "startMs": 28850,
+  "endMs": 29890,
+  "timestampMs": 28850,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " por",
+  "startMs": 29890,
+  "endMs": 30250,
+  "timestampMs": 29890,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " toda",
+  "startMs": 30250,
+  "endMs": 30510,
+  "timestampMs": 30250,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " colombia",
+  "startMs": 30510,
+  "endMs": 31050,
+  "timestampMs": 30510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " con",
+  "startMs": 31050,
+  "endMs": 31230,
+  "timestampMs": 31050,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " su",
+  "startMs": 31230,
+  "endMs": 31470,
+  "timestampMs": 31230,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nuevo",
+  "startMs": 31470,
+  "endMs": 31730,
+  "timestampMs": 31470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " álbum",
+  "startMs": 31730,
+  "endMs": 32670,
+  "timestampMs": 31730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " luchador",
+  "startMs": 32670,
+  "endMs": 33480,
+  "timestampMs": 32670,
+  "confidence": null,
+  "pageBreakAfter": false
+ }
+]
